@@ -25,7 +25,8 @@ def main() -> None:
     old = min((s for s in snaps[:-1]), default=None,
               key=lambda s: abs((day - datetime.date.fromisoformat(s["date"])).days - 7))
     was = {r["repo"]: r["stars"] for c in old["categories"] for r in c["projects"]} if old else {}
-    days = (day - datetime.date.fromisoformat(old["date"])).days if old else 0
+    gap = (day - datetime.date.fromisoformat(old["date"])).days if old else 0
+    days = f"{gap} day{'' if gap == 1 else 's'}"
 
     def lead(c):
         return c["projects"][0]["stars"] if c["projects"] else 0
@@ -45,7 +46,7 @@ def main() -> None:
         f"{len(groups[2][2])} taken.", ""]
     for name, means, rows in groups:
         out += [f"## {name}: {means}", "", "| Category | People use | Leading agent-native project | Stars |"
-                + (f" {days} days |" if old else ""), "|---|---|---|---:|" + ("---:|" if old else "")]
+                + (f" {days} |" if old else ""), "|---|---|---|---:|" + ("---:|" if old else "")]
         for c in rows:
             r = c["projects"][0] if c["projects"] else None
             out.append(f"| {c['name']} | {c['people_use']} | {link(r) if r else 'none found'} | {k(r['stars']) if r else ''} |"
@@ -54,7 +55,7 @@ def main() -> None:
     if old:
         movers = sorted({r["repo"]: r for c in cats for r in c["projects"] if r["repo"] in was}.values(),
                         key=lambda r: was[r["repo"]] - r["stars"])[:10]
-        out += [f"## Fastest growing over {days} days", "", "| Project | Stars | Gained |", "|---|---:|---:|"]
+        out += [f"## Fastest growing over {days}", "", "| Project | Stars | Gained |", "|---|---:|---:|"]
         out += [f"| {link(r)} | {k(r['stars'])} | {gain(r)} |" for r in movers] + [""]
     out += ["## Every project counted", ""]
     for c in sorted(cats, key=lambda c: c["name"]):

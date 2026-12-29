@@ -6,7 +6,7 @@ Which kinds of professional software already have an open-source version that AI
 
 ## Open: nothing past 1,000 stars
 
-| Category | People use | Leading agent-native project | Stars | 1 days |
+| Category | People use | Leading agent-native project | Stars | 1 day |
 |---|---|---|---:|---:|
 | RFPs and proposals | Loopio, Responsive | [AnshMNSoni/B2B-RFP-Agent](https://github.com/AnshMNSoni/B2B-RFP-Agent) | 11 | +0 |
 | Compliance evidence | Vanta, Drata | [kriss-b/llm-iso27001](https://github.com/kriss-b/llm-iso27001) | 78 | +0 |
@@ -20,7 +20,7 @@ Which kinds of professional software already have an open-source version that AI
 
 ## Early: a leader between 1,000 and 10,000
 
-| Category | People use | Leading agent-native project | Stars | 1 days |
+| Category | People use | Leading agent-native project | Stars | 1 day |
 |---|---|---|---:|---:|
 | Contracts and legal review | Ironclad, Lexis | [Open-Source-Legal/OpenContracts](https://github.com/Open-Source-Legal/OpenContracts) | 1,594 | +1 |
 | Data pipelines | dbt, Fivetran | [slothflowlabs/duckle](https://github.com/slothflowlabs/duckle) | 1,638 | +0 |
@@ -35,7 +35,7 @@ Which kinds of professional software already have an open-source version that AI
 
 ## Taken: a leader past 10,000
 
-| Category | People use | Leading agent-native project | Stars | 1 days |
+| Category | People use | Leading agent-native project | Stars | 1 day |
 |---|---|---|---:|---:|
 | CRM and sales | Salesforce, HubSpot | [trycompai/crm](https://github.com/trycompai/crm) | 12,540 | +3 |
 | PDF editing and forms | Acrobat | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 16,140 | +26 |
@@ -49,7 +49,7 @@ Which kinds of professional software already have an open-source version that AI
 | Video editing | Premiere, CapCut | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 115,930 | +246 |
 | Browser control | Chrome | [browser-use/browser-use](https://github.com/browser-use/browser-use) | 124,614 | +17 |
 
-## Fastest growing over 1 days
+## Fastest growing over 1 day
 
 | Project | Stars | Gained |
 |---|---:|---:|
