@@ -1,5 +1,5 @@
 {
- "note": "Reviewed from public descriptions, not hands-on tests. `no` means it does not belong in this index, not that it is bad.",
+ "note": "Read ABOUT.md for the rule. Decided from descriptions, READMEs and license files on 2026-12-29, not from hands-on tests. Decisions in yes and no are per category. seen is what GitHub reported when the project was reviewed; a difference puts it back in queue.json.",
  "yes": {
   "3D modeling and CAD": [
    "ahujasid/mcp-for-blender",
@@ -8,7 +8,6 @@
    "tangency-labs/solidcraft",
    "arjun988/blender-skills",
    "EL4CTEO/blender-skills",
-   "Adam-CAD/CADAM",
    "Bndrwe/bob",
    "wzyn20051216/solidworks-automation-skill"
   ],
@@ -52,7 +51,6 @@
   "Office documents": [
    "iOfficeAI/OfficeCLI",
    "genspark-ai/genoffice",
-   "dream-num/univer",
    "icip-cas/PPTAgent",
    "ningzimu/codex-ppt-skill",
    "tw93/Kami"
@@ -92,17 +90,13 @@
    "nkarasiak/qgis-mcp"
   ],
   "Statistics and experiments": [
-   "brycewang-stanford/StatsPAI",
-   "JiamWei624/CausalOps"
+   "brycewang-stanford/StatsPAI"
   ],
   "Forecasting": [
-   "TimeCopilot/timecopilot",
    "D2I-Group/TSFLab",
-   "skforecast/skforecast-ai",
-   "Nixtla/nixtla"
+   "skforecast/skforecast-ai"
   ],
   "Dashboards and BI": [
-   "cube-js/cube",
    "Canner/WrenAI",
    "getnao/nao",
    "microsoft/powerbi-modeling-mcp",
@@ -144,11 +138,8 @@
    "evolsb/claude-legal-skill",
    "JSv4/Docxodus"
   ],
-  "RFPs and proposals": [
-   "AnshMNSoni/B2B-RFP-Agent"
-  ],
+  "RFPs and proposals": [],
   "CRM and sales": [
-   "trycompai/crm",
    "macro-inc/macro",
    "relaticle/relaticle",
    "pdovhomilja/nextcrm-app"
@@ -159,8 +150,7 @@
   ],
   "Phone and voice agent testing": [
    "attenlabs/hotato",
-   "egma-ai/egma",
-   "EfficientAI-tech/efficientAI"
+   "egma-ai/egma"
   ],
   "Compliance evidence": [
    "better-isms/grcskills",
@@ -186,7 +176,6 @@
   "Genealogy": [
    "DenisSergeevitch/ex-ussr-kinship-research",
    "ItIsCuthNotCup/genealogy-agent-skills",
-   "kravtsovd/agentic-genealogy",
    "Kinprove/genealogy-research-recipes",
    "Scormave/gramps-web-mcp"
   ],
@@ -196,38 +185,1523 @@
    "microsoft/playwright-mcp",
    "jackwener/OpenCLI",
    "citrolabs/ego-lite",
-   "browseros-ai/BrowserOS",
-   "nanobrowser/nanobrowser"
+   "browseros-ai/BrowserOS"
   ]
  },
- "no": [
-  "Datalogic5/anylogic",
-  "Giskard-AI/giskard-oss",
-  "Jaimin4518/OnScreen-Liftoff-Protocol",
-  "Nexting-ai/nexting",
-  "agentes-chat/agentes-chat",
-  "aka-erfan/CostX-BIM-Estimating-Setup-Guide",
-  "alpkeskin/mosint",
-  "aoci-spec/aoci-code",
-  "apify/apify-mcp-server",
-  "career-ops-hq/career-ops",
-  "cloveric/tarobird",
-  "droidrun/mobilerun",
-  "eracle/OpenOutreach",
-  "firecrawl/cli",
-  "firecrawl/firecrawl-mcp-server",
-  "gnekt/My-Brain-Is-Full-Crew",
-  "gosom/google-maps-scraper",
-  "greenfield-inc/Pane",
-  "maxrave-dev/kotlin-footguns",
-  "nano-muse/nanoMuse",
-  "opendatalab/MinerU",
-  "pibotspace/PiBot",
-  "redhat-et/ripwire",
-  "retentioneering/retentioneering-tools",
-  "samugit83/redamon",
-  "strukto-ai/mirage",
-  "trailhq/Trail-Code",
-  "xerj-org/xerj"
- ]
+ "no": {
+  "3D modeling and CAD": {
+   "Adam-CAD/CADAM": "A web app with its own AI. No MCP server, skill or CLI for another agent."
+  },
+  "Music and audio": {
+   "maxrave-dev/kotlin-footguns": "Kotlin coding advice."
+  },
+  "Office documents": {
+   "dream-num/univer": "An SDK. A developer has to build an app or agent tool with it first.",
+   "opendatalab/MinerU": "Converts documents for models to read; does not edit them."
+  },
+  "PDF editing and forms": {
+   "xerj-org/xerj": "A search engine."
+  },
+  "Maps and GIS": {
+   "aoci-spec/aoci-code": "Maps a codebase, not a place.",
+   "apify/apify-mcp-server": "Web scraping.",
+   "career-ops-hq/career-ops": "Job search.",
+   "Datalogic5/anylogic": "Download page, not a tool.",
+   "firecrawl/cli": "Web scraping.",
+   "firecrawl/firecrawl-mcp-server": "Web scraping.",
+   "Giskard-AI/giskard-oss": "Tests language models.",
+   "gosom/google-maps-scraper": "Scrapes business listings.",
+   "redhat-et/ripwire": "Code search.",
+   "samugit83/redamon": "Security testing.",
+   "trailhq/Trail-Code": "Memory for coding agents."
+  },
+  "Statistics and experiments": {
+   "JiamWei624/CausalOps": "A workbench with its own assistant. The MCP bridge in the source checks study designs but does not run analyses."
+  },
+  "Forecasting": {
+   "Nixtla/nixtla": "A Python client for a paid hosted model. A developer has to write code first, and there is no MCP server, skill or agent CLI.",
+   "TimeCopilot/timecopilot": "A forecasting agent with a CLI for people. No MCP server or skill for another agent."
+  },
+  "Dashboards and BI": {
+   "cube-js/cube": "The open-source core offers SQL, REST and GraphQL for developers. The MCP server belongs to the commercial Cube platform."
+  },
+  "Shift rosters and routes": {
+   "google/or-tools": "A programming library. A developer has to write code first."
+  },
+  "RFPs and proposals": {
+   "AnshMNSoni/B2B-RFP-Agent": "A web app that runs its own agents. No MCP server, skill or CLI for another agent."
+  },
+  "CRM and sales": {
+   "trycompai/crm": "Its own built-in agent works in it. It connects out to MCP servers but has no MCP server, skill or CLI that lets another agent in."
+  },
+  "Email": {
+   "alpkeskin/mosint": "Investigates email addresses.",
+   "eracle/OpenOutreach": "Lead generation.",
+   "gnekt/My-Brain-Is-Full-Crew": "Personal notes.",
+   "gosom/google-maps-scraper": "Scrapes business listings.",
+   "strukto-ai/mirage": "A virtual file system."
+  },
+  "Phone and voice agent testing": {
+   "agentes-chat/agentes-chat": "Team chat.",
+   "cloveric/tarobird": "Runs coding agents.",
+   "droidrun/mobilerun": "Automates mobile apps.",
+   "EfficientAI-tech/efficientAI": "A web app and Python SDK. The CLI starts the server; there is no MCP server or skill for another agent.",
+   "gosom/google-maps-scraper": "Scrapes business listings.",
+   "greenfield-inc/Pane": "Manages coding agents.",
+   "nano-muse/nanoMuse": "Personal assistant.",
+   "Nexting-ai/nexting": "Schedules agents.",
+   "pibotspace/PiBot": "Personal assistant."
+  },
+  "Construction estimating": {
+   "aka-erfan/CostX-BIM-Estimating-Setup-Guide": "Download page, not a tool.",
+   "Jaimin4518/OnScreen-Liftoff-Protocol": "Download page, not a tool."
+  },
+  "Simulation": {
+   "Datalogic5/anylogic": "Download page, not a tool.",
+   "retentioneering/retentioneering-tools": "Clickstream analytics."
+  },
+  "Genealogy": {
+   "kravtsovd/agentic-genealogy": "A written method and data formats. Not packaged as a skill, MCP server or CLI."
+  },
+  "Browser control": {
+   "nanobrowser/nanobrowser": "A browser extension that is itself the agent. No MCP server, skill or CLI for another agent."
+  }
+ },
+ "projects": {
+  "0xsline/OpenChatCut": {
+   "id": 1301135370,
+   "kind": "app",
+   "via": "MCP server and skills",
+   "license_class": "open",
+   "license_reason": "AGPL-3.0",
+   "seen": {
+    "license": "AGPL-3.0",
+    "about": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering."
+   }
+  },
+  "3dneweraai/3d-new-era-ai": {
+   "id": 1368938383,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Open-source home design and floor plan editor in Rust (a Sweet Home 3D alternative) with a built-in MCP server: your AI agent draws walls, furnishes rooms, checks lighting and ergonomics, and renders photos — live, on your own machine."
+   }
+  },
+  "8cheh/dsh-medit": {
+   "id": 1477828057,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "DeepSeek Harness and medit-mcp",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "medit AI music editor (DAW) as a DSH plugin: left-sidebar panel, 95 MCP tools for the agent, and an OpenAI-compatible shim so the editor assistant uses the model already configured in DSH."
+   }
+  },
+  "Agents365-ai/drawio-skill": {
+   "id": 1171833693,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "restricted",
+   "license_reason": "MIT text with one named company and its products shut out, so it is not open to everyone ([license](https://github.com/Agents365-ai/drawio-skill/blob/HEAD/LICENSE)).",
+   "seen": {
+    "license": "NOASSERTION",
+    "about": "Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift and PR diffs, CI architecture tests, git-history timelapse, whiteboard derasterize, HTML/PPTX/Mermaid exports."
+   }
+  },
+  "ahujasid/ableton-mcp": {
+   "id": 951429064,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "Ableton Live",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Control Ableton Live with any LLM: create tracks, arrange clips & compose music via MCP"
+   }
+  },
+  "ahujasid/mcp-for-blender": {
+   "id": 944414751,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "Blender",
+   "license_class": "open",
+   "license_reason": "GPL-3.0",
+   "seen": {
+    "license": "GPL-3.0",
+    "about": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation."
+   }
+  },
+  "AirsupHQ/factory-skill": {
+   "id": 1416220328,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "MIT, plus a note about bundled three.js, also MIT ([license](https://github.com/AirsupHQ/factory-skill/blob/HEAD/LICENSE))",
+   "seen": {
+    "license": "NOASSERTION",
+    "about": "Describe a factory in one line. Claude builds it as a live 3D simulation you can run. Open source agent skill: real discrete event simulation, tilt-shift miniature."
+   }
+  },
+  "aklofas/kicad-happy": {
+   "id": 1176559390,
+   "kind": "skill",
+   "via": "skills",
+   "needs": "KiCad project files",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "KiCad design review for AI agents: schematics, PCB layouts, Gerbers, EMC, SPICE, parts sourcing and fab prep."
+   }
+  },
+  "alchaincyf/huashu-design": {
+   "id": 1215145625,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent"
+   }
+  },
+  "alisaitteke/photoshop-mcp": {
+   "id": 1142857237,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "Adobe Photoshop",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "MCP for Adobe Photoshop. 118 tools. Control from Cursor, Claude or custom LLMs."
+   }
+  },
+  "AltimateAI/altimate-code": {
+   "id": 1168055015,
+   "kind": "app",
+   "via": "CLI and agent plugins",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Open-source agentic data engineering harness for dbt, SQL, and cloud warehouses. 100+ tools, 10 warehouses, AI-powered."
+   }
+  },
+  "arjun988/blender-skills": {
+   "id": 1289817225,
+   "kind": "skill",
+   "via": "skills",
+   "needs": "Blender",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export."
+   }
+  },
+  "astronomer/agents": {
+   "id": 1133647197,
+   "kind": "connector",
+   "via": "MCP server, CLI and skills",
+   "needs": "Apache Airflow",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "AI agent tooling for data engineering workflows."
+   }
+  },
+  "attenlabs/hotato": {
+   "id": 1290364502,
+   "kind": "app",
+   "via": "MCP server, CLI and skills",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Test voice agents offline. hotato finds talk-overs and missed interruptions in two-channel call recordings, suggests the setting to change, pins each one as a test and proves the fix in CI. Python CLI for Vapi, Retell, LiveKit and Pipecat. No account needed."
+   }
+  },
+  "BackplaneWorks/Backplane": {
+   "id": 1359423285,
+   "kind": "app",
+   "via": "skills and MCP tools",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Agentic hardware development with KiCad, written in Rust"
+   }
+  },
+  "better-isms/grcskills": {
+   "id": 1425400030,
+   "kind": "skill",
+   "via": "skills",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Open GRC skills for AI agents. By ISMS Copilot."
+   }
+  },
+  "bex-co/beancount-io": {
+   "id": 300529232,
+   "kind": "app",
+   "via": "CLI, skills and MCP server",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI agents. Polished iOS & Android app built with React Native + Expo."
+   }
+  },
+  "bimwright/rvt-mcp": {
+   "id": 1213284213,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "Autodesk Revit",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Local .NET MCP gateway for Autodesk Revit 2022-2027 - query, edit BIM elements, views, schedules, families, and C# scripting."
+   }
+  },
+  "bmz404/ReelCue": {
+   "id": 1482295050,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Video scoring for AI agents. Compare nine music previews, choose a style, and create an original frame-locked score with dialogue, sound effects and editable stems. Works with Codex, Claude Code, Cursor and Gemini CLI."
+   }
+  },
+  "Bndrwe/bob": {
+   "id": 1502548912,
+   "kind": "app",
+   "via": "MCP server, CLI and skill",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies."
+   }
+  },
+  "braedonsaunders/bidwright": {
+   "id": 1188794036,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "AGPL-3.0",
+   "seen": {
+    "license": "AGPL-3.0",
+    "about": "AI-native construction estimating platform for intake, takeoff, pricing, scheduling, knowledge, and quotes."
+   }
+  },
+  "browser-use/browser-use": {
+   "id": 881458615,
+   "kind": "app",
+   "via": "CLI, skill and MCP server",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Stealth browser infrastructure for AI agents."
+   }
+  },
+  "browser-use/video-use": {
+   "id": 1208221543,
+   "kind": "skill",
+   "via": "skill",
+   "needs": "an ElevenLabs API key",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Edit videos with coding agents"
+   }
+  },
+  "browseros-ai/BrowserOS": {
+   "id": 985839104,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "AGPL-3.0",
+   "seen": {
+    "license": "AGPL-3.0",
+    "about": "🌐 The browser built for your agents!"
+   }
+  },
+  "brycewang-stanford/StatsPAI": {
+   "id": 1026640764,
+   "kind": "library",
+   "via": "MCP server and plugin",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Agent-native Python toolkit for causal inference and econometrics. People and AI agents share one API and an MCP server; study protocols make an agent's run checkable; Stata/R parity grades."
+   }
+  },
+  "bschoepke/ableton-live-mcp": {
+   "id": 1228117001,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "Ableton Live",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "General-purpose MCP bridge for Ableton Live"
+   }
+  },
+  "Canner/WrenAI": {
+   "id": 771350543,
+   "kind": "app",
+   "via": "CLI, skill and MCP server",
+   "needs": "a database to query",
+   "license_class": "open",
+   "license_reason": "Apache-2.0, with docs under CC BY 4.0 ([license](https://github.com/Canner/WrenAI/blob/HEAD/LICENSE))",
+   "seen": {
+    "license": "NOASSERTION",
+    "about": "GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more."
+   }
+  },
+  "caru-ini/stack-diagram": {
+   "id": 1441517767,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Agent skill: describe your stack in a sentence, get an architecture diagram with official logos"
+   }
+  },
+  "cathrynlavery/diagram-design": {
+   "id": 1212769188,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+   }
+  },
+  "Chenruishuo/posterly": {
+   "id": 1254334425,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "AGPL-3.0",
+   "seen": {
+    "license": "AGPL-3.0",
+    "about": "Build academic conference posters as a single HTML/CSS file, rendered to print-ready PDF via headless Chromium. A coding-agent skill."
+   }
+  },
+  "citrolabs/ego-lite": {
+   "id": 1212503250,
+   "kind": "connector",
+   "via": "skill",
+   "needs": "the ego lite browser (free, closed source)",
+   "license_class": "open",
+   "license_reason": "MIT for this repository; the browser it drives is closed source ([source](https://github.com/citrolabs/ego-lite/blob/HEAD/AGENTS.md))",
+   "seen": {
+    "license": "MIT",
+    "about": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config."
+   }
+  },
+  "constructelligence-lab/construction-agent-skills": {
+   "id": 1387553017,
+   "kind": "skill",
+   "via": "skills",
+   "license_class": "open",
+   "license_reason": "CC BY 4.0, an open content license that allows commercial use",
+   "seen": {
+    "license": "CC-BY-4.0",
+    "about": "46 installable agent skills for construction: estimating, architecture, rendering, engineering, scheduling, site, safety, commercial and BD. Claude Code plugin, plain SKILL.md, CC BY 4.0."
+   }
+  },
+  "croffasia/itsaplan": {
+   "id": 1300991151,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "AGPL-3.0",
+   "seen": {
+    "license": "AGPL-3.0",
+    "about": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products."
+   }
+  },
+  "D2I-Group/TSFLab": {
+   "id": 1191988173,
+   "kind": "app",
+   "via": "skills and CLI",
+   "license_class": "open",
+   "license_reason": "MIT; bundled models keep their own licenses ([license](https://github.com/D2I-Group/TSFLab/blob/HEAD/LICENSE))",
+   "seen": {
+    "license": "NOASSERTION",
+    "about": "Agent-first time-series forecasting platform: 190+ reproduced models, fair benchmarks, rolling real-time tracks, and a public leaderboard."
+   }
+  },
+  "daishuge/pcb-skill": {
+   "id": 1361223302,
+   "kind": "skill",
+   "via": "skill",
+   "needs": "EasyEDA Pro",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Agent skill for taking a hardware idea to a manufacturable PCB: concept, schematic, sourcing, layout, routing, verification, and a purchase staged to the pre-payment page. Drives EasyEDA Pro over MCP from Claude Code or Codex."
+   }
+  },
+  "data-goblin/power-bi-agentic-development": {
+   "id": 1134840817,
+   "kind": "skill",
+   "via": "skills",
+   "needs": "Microsoft Power BI",
+   "license_class": "open",
+   "license_reason": "GPL-3.0",
+   "seen": {
+    "license": "GPL-3.0",
+    "about": "Power BI AI skills and Power BI agents for Claude Code and GitHub Copilot: a plugin marketplace of Power BI skills, subagents, and hooks for semantic models, DAX, TMDL, reports, and AI dashboards. Includes Microsoft Fabric skills and Fabric agents. Weekly updates."
+   }
+  },
+  "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction": {
+   "id": 1141336664,
+   "kind": "skill",
+   "via": "skills",
+   "license_class": "open",
+   "license_reason": "MIT for the skills; the separate price database is non-commercial",
+   "seen": {
+    "license": "MIT",
+    "about": "221 AI skills for construction: BIM analysis, cost estimation, scheduling, document control, and automation with Claude Code"
+   }
+  },
+  "datadrivenconstruction/OpenConstructionERP": {
+   "id": 1199643986,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "AGPL-3.0",
+   "seen": {
+    "license": "AGPL-3.0",
+    "about": "Open-source construction ERP - BOQ, PDF/CAD/BIM takeoff, AI cost matching, 293 guided cases. 120,000+ priced positions, 45 languages, 277 modules, cost data for 40+ markets. AGPL-3.0. pip install openconstructionerp"
+   }
+  },
+  "dbt-labs/dbt-agent-skills": {
+   "id": 1130059064,
+   "kind": "skill",
+   "via": "skills",
+   "needs": "dbt",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "A curated collection of Agent Skills for working with dbt, to help AI agents understand and execute dbt workflows more effectively."
+   }
+  },
+  "dekart-xyz/geosql": {
+   "id": 1199203316,
+   "kind": "skill",
+   "via": "skill",
+   "needs": "PostGIS, BigQuery, Snowflake or Wherobots",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "A Claude/Codex skill for geospatial data"
+   }
+  },
+  "DenisSergeevitch/ex-ussr-kinship-research": {
+   "id": 1433057196,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language."
+   }
+  },
+  "dickwu/apple-design-skill": {
+   "id": 1168827461,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex."
+   }
+  },
+  "dotpm/obsidian-pm": {
+   "id": 1196349223,
+   "kind": "app",
+   "via": "MCP server and CLI",
+   "needs": "Obsidian",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Project management inside Obsidian. Table, Gantt and Kanban over plain Markdown notes, with a local API for agents and scripts."
+   }
+  },
+  "dubbl-org/dubbl": {
+   "id": 1170466556,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "A full-featured, open-source alternative to Xero and QuickBooks. It is API-first, developer-friendly, and built for teams that want full control over their financial data."
+   }
+  },
+  "earthtojake/text-to-cad": {
+   "id": 1217522067,
+   "kind": "app",
+   "via": "CLI and agent plugin",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Design physical products with AI"
+   }
+  },
+  "egma-ai/egma": {
+   "id": 1319495166,
+   "kind": "app",
+   "via": "CLI and skills",
+   "license_class": "open",
+   "license_reason": "MIT, except a separate commercial ee/ folder ([license](https://github.com/egma-ai/egma/blob/HEAD/LICENSE))",
+   "seen": {
+    "license": "NOASSERTION",
+    "about": "the first open-source platform for simulation testing, monitoring and self-improving voice agents"
+   }
+  },
+  "EL4CTEO/blender-skills": {
+   "id": 1419708427,
+   "kind": "skill",
+   "via": "skills",
+   "needs": "Blender",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA."
+   }
+  },
+  "enhengX/krita-relay": {
+   "id": 1506662667,
+   "kind": "connector",
+   "via": "CLI and skill",
+   "needs": "Krita",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Krita plugin and CLI for AI-powered image editing and automation. Let Codex, Claude Code and other AI agents inspect the canvas, edit layers and export images in Krita 5 on Windows x64 and macOS."
+   }
+  },
+  "evolsb/claude-legal-skill": {
+   "id": 1142793867,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "AI-powered contract review skill with CUAD risk detection, market benchmarks, and lawyer-ready redlines. Works with Claude Code, Codex, Cursor, and 26+ tools."
+   }
+  },
+  "genspark-ai/genoffice": {
+   "id": 1318187016,
+   "kind": "app",
+   "via": "CLI, skill and MCP server",
+   "license_class": "open",
+   "license_reason": "Apache-2.0, except a reserved commercial ee/ folder ([license](https://github.com/genspark-ai/genoffice/blob/HEAD/ee/LICENSE))",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux."
+   }
+  },
+  "getnao/nao": {
+   "id": 1125445550,
+   "kind": "app",
+   "via": "skills, CLI and MCP server",
+   "needs": "a database to query",
+   "license_class": "open",
+   "license_reason": "Apache-2.0, except files marked Enterprise ([license](https://github.com/getnao/nao/blob/HEAD/LICENSE-ENTERPRISE))",
+   "seen": {
+    "license": "NOASSERTION",
+    "about": "👾 nao is the #1 open source agentic BI. (1) Create context with nao-core cli, (2) deploy nao chat interface for everyone"
+   }
+  },
+  "giltotherescue/slashbooks": {
+   "id": 1273830468,
+   "kind": "app",
+   "via": "CLI and skills",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Open-source bookkeeping engine your AI agent runs. Local books, deterministic math, cash and opt-in accrual for single-company USD SaaS and services. Works in Claude Code, Codex and Cowork."
+   }
+  },
+  "GLips/Figma-Context-MCP": {
+   "id": 931892749,
+   "kind": "hosted-client",
+   "via": "MCP server",
+   "needs": "a Figma account",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "MCP server to provide Figma layout information to AI coding agents like Cursor"
+   }
+  },
+  "heygen-com/hyperframes": {
+   "id": 1177402105,
+   "kind": "app",
+   "via": "CLI and skills",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
+   }
+  },
+  "HorizunGroup/horizun-revit-mcp": {
+   "id": 1319826567,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "Autodesk Revit",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Revit MCP server for Revit 2023–2027. Lets Claude, ChatGPT, Codex or any MCP client read, model, document and audit a Revit project; every write is rehearsed first and read back after the commit. Free and open source (Apache-2.0); a Pro edition and sister MCPs for Navisworks, Civil 3D, Power BI and MS Project are at horizunhub.com."
+   }
+  },
+  "icip-cas/PPTAgent": {
+   "id": 911831076,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "An Agentic Framework for Reflective PowerPoint Generation"
+   }
+  },
+  "imgly/codesign": {
+   "id": 1307596463,
+   "kind": "app",
+   "via": "MCP server and plugin",
+   "license_class": "restricted",
+   "license_reason": "The plugin files are MIT, but the design engine they start is proprietary, free to use locally ([license](https://github.com/imgly/codesign/blob/HEAD/README.md#licensing)).",
+   "seen": {
+    "license": "MIT",
+    "about": "CoDesign gives AI agents like Claude Code, Codex and PI a real design engine for genuine, editable designs, not flat images. Bring in what you have: InDesign, Photoshop, PowerPoint and PDF files stay editable. Exports print PDFs (CMYK, bleed) and videos. Every design opens in a built-in editor for manual fixes. Runs on your machine, no account."
+   }
+  },
+  "intuit/quickbooks-online-mcp-server": {
+   "id": 1070964824,
+   "kind": "hosted-client",
+   "via": "MCP server",
+   "needs": "a QuickBooks Online account",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "The QuickBooks MCP Server lets AI assistants access QuickBooks data via a standard interface. It uses the Model Context Protocol to expose QBO features as callable tools, enabling developers to build AI apps that fetch real-time QBO data through MCP."
+   }
+  },
+  "iOfficeAI/OfficeCLI": {
+   "id": 1182212878,
+   "kind": "app",
+   "via": "CLI, skill and MCP server",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "OfficeCLI is the first and best Office suite purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required."
+   }
+  },
+  "IPedrax/BIMCraft": {
+   "id": 1420807520,
+   "kind": "app",
+   "via": "MCP server and CLI",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "BIMCraft: building information modeling; an open-source, clean-room take on the Revit workflow in pure Rust, built to be driven by agents"
+   }
+  },
+  "ItIsCuthNotCup/genealogy-agent-skills": {
+   "id": 1511815706,
+   "kind": "skill",
+   "via": "skills and CLIs",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Apache-2.0 AI agent skills & stdlib CLIs for deep primary-source genealogy (US 1950 Census/PHMC OCR, Southern Italian State Archives, Ulster-Scots/PRONI, surname reverse-engineering, GPS research)"
+   }
+  },
+  "Jacck/mcp-ortools": {
+   "id": 906424347,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Model Context Protocol (MCP) server implementation using Google OR-Tools for constraint solving"
+   }
+  },
+  "jackwener/OpenCLI": {
+   "id": 1181982220,
+   "kind": "app",
+   "via": "CLI and skills",
+   "needs": "Chrome or Chromium",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives."
+   }
+  },
+  "JSv4/Docxodus": {
+   "id": 1104173770,
+   "kind": "library",
+   "via": "MCP server and CLI",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "The open-source Word engine: render, edit, diff and redline .docx with native tracked changes, in .NET, the browser, Python or MCP. Part of the Open Source Legal stack."
+   }
+  },
+  "kaankiziltug/logo-design-skill": {
+   "id": 1388867993,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library."
+   }
+  },
+  "kajisho5/ffmpeg-skill": {
+   "id": 1356077516,
+   "kind": "skill",
+   "via": "skill and MCP server",
+   "needs": "FFmpeg",
+   "license_class": "open",
+   "license_reason": "MIT, with a second MIT notice for adapted parts ([license](https://github.com/kajisho5/ffmpeg-skill/blob/HEAD/LICENSE))",
+   "seen": {
+    "license": "NOASSERTION",
+    "about": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys."
+   }
+  },
+  "karanb192/itr-wala": {
+   "id": 1312554298,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "File your Indian income tax return (ITR) from your terminal. Deterministic tax engine, both regimes, AY 2026-27. Claude Code / Codex / Gemini skill."
+   }
+  },
+  "kentaroajisaka/tax-law-mcp": {
+   "id": 1169868641,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "the Japanese e-Gov and tax agency websites (free)",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "MCP server for Japanese tax law — e-Gov API & NTA 通達 (administrative circulars)"
+   }
+  },
+  "Kentucky-ai/opentakeoff": {
+   "id": 1271800796,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "AGPL-3.0",
+   "seen": {
+    "license": "AGPL-3.0",
+    "about": "Free, open-source construction takeoff, estimating and bidding that runs on your computer. Add AI models from the Kentucky AI marketplace that read your drawings, or hand the same engine to your own AI agent over MCP."
+   }
+  },
+  "Kinprove/genealogy-research-recipes": {
+   "id": 1302557423,
+   "kind": "skill",
+   "via": "skills",
+   "license_class": "restricted",
+   "license_reason": "Functional Source License: no competing commercial use until each version turns MIT ([license](https://github.com/Kinprove/genealogy-research-recipes/blob/HEAD/LICENSE)).",
+   "seen": {
+    "license": "NOASSERTION",
+    "about": "Fact-checked genealogy research recipes for AI agents: DNA evidence and record searches."
+   }
+  },
+  "kriss-b/llm-iso27001": {
+   "id": 1218881505,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "ISO 27001 (+ 42001 + NIS2 + EN 18286) ISMS framework designed to be operated by LLM Agents"
+   }
+  },
+  "loonghao/photoshop-python-api-mcp-server": {
+   "id": 912479045,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "Adobe Photoshop on Windows",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "A Model Context Protocol (MCP) server that interfaces with Adobe Photoshop's Python API. Enables LLMs to execute image editing operations, automate workflows, and manage Photoshop tasks through structured commands and context-aware interactions."
+   }
+  },
+  "lucdesign/indesign-mcp-server": {
+   "id": 997312897,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "Adobe InDesign",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "A comprehensive MCP server for Adobe InDesign automation with 35+ professional tools"
+   }
+  },
+  "macro-inc/macro": {
+   "id": 1092407718,
+   "kind": "app",
+   "via": "MCP server",
+   "needs": "a Macro account for its hosted MCP server",
+   "license_class": "open",
+   "license_reason": "AGPL-3.0",
+   "seen": {
+    "license": "AGPL-3.0",
+    "about": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory."
+   }
+  },
+  "markdown-viewer/skills": {
+   "id": 1146800670,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "CC BY 4.0, an open content license that allows commercial use",
+   "seen": {
+    "license": "CC-BY-4.0",
+    "about": "Opinionated skills for AI coding agents to create stunning diagrams and visualizations directly in Markdown. These skills extend agent capabilities across diagram generation, data visualization, and technical documentation."
+   }
+  },
+  "mcp-servers-for-revit/mcp-server-for-revit-python": {
+   "id": 986177227,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "Autodesk Revit",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": ""
+   }
+  },
+  "microsoft/playwright-mcp": {
+   "id": 952688112,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Playwright MCP server"
+   }
+  },
+  "microsoft/powerbi-modeling-mcp": {
+   "id": 1077436684,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "Microsoft Power BI",
+   "license_class": "restricted",
+   "license_reason": "The repository holds documentation; the server itself comes under a Microsoft EULA with no source ([license](https://github.com/microsoft/powerbi-modeling-mcp/blob/HEAD/EULA.txt)).",
+   "seen": {
+    "license": "MIT",
+    "about": "The Power BI Modeling MCP Server, brings Power BI semantic modeling capabilities to your AI agents."
+   }
+  },
+  "miskibin/synkopa": {
+   "id": 1339229451,
+   "kind": "app",
+   "via": "CLI and MCP server",
+   "license_class": "open",
+   "license_reason": "AGPL-3.0",
+   "seen": {
+    "license": "AGPL-3.0",
+    "about": "open-source DAW with an FL Studio workflow. Patterns, Channel Rack, piano roll, vocal tuning, and a CLI that AI agents can drive."
+   }
+  },
+  "mprove-io/mprove": {
+   "id": 173731695,
+   "kind": "app",
+   "via": "MCP server",
+   "needs": "a database to query",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Open Source Agentic Business Intelligence with Malloy Semantic Layer :tada:"
+   }
+  },
+  "nexu-io/open-design": {
+   "id": 1223170290,
+   "kind": "app",
+   "via": "skills, CLI and MCP server",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace."
+   }
+  },
+  "nexu-io/openmotion": {
+   "id": 1235403234,
+   "kind": "app",
+   "via": "MCP server and skill",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy."
+   }
+  },
+  "nfsarch33/pdf-mcp-server": {
+   "id": 1117155137,
+   "kind": "app",
+   "via": "MCP server and CLI",
+   "license_class": "open",
+   "license_reason": "Apache-2.0; its PyMuPDF dependency is AGPL-3.0 ([license](https://github.com/nfsarch33/pdf-mcp-server/blob/HEAD/LICENSE))",
+   "seen": {
+    "license": "NOASSERTION",
+    "about": "Local-first CLI + MCP server for everything PDF: form fill, OCR, redaction, signatures, table extraction, and LLM-backed document understanding."
+   }
+  },
+  "nicobailon/visual-explainer": {
+   "id": 1159484260,
+   "kind": "skill",
+   "via": "skill and MCP server",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps"
+   }
+  },
+  "ningzimu/codex-ppt-skill": {
+   "id": 1221429772,
+   "kind": "skill",
+   "via": "skill",
+   "needs": "an image model (built into Codex)",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents"
+   }
+  },
+  "nkarasiak/qgis-mcp": {
+   "id": 1178373327,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "QGIS",
+   "license_class": "open",
+   "license_reason": "GPL-2.0",
+   "seen": {
+    "license": "GPL-2.0",
+    "about": "Connect QGIS to AI agent through the Model Context Protocol (MCP)"
+   }
+  },
+  "Nutlope/hallmark": {
+   "id": 1222917575,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex."
+   }
+  },
+  "nutriandrea/adobe-indesign-mcp": {
+   "id": 1257231029,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "Adobe InDesign",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "MCP server for Adobe InDesign — 194 tools across 33 handlers, with UXP plugin, macOS JXA and Windows COM bridges"
+   }
+  },
+  "oaslananka/kicad-mcp-pro": {
+   "id": 1255527274,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "KiCad",
+   "license_class": "open",
+   "license_reason": "AGPL-3.0",
+   "seen": {
+    "license": "AGPL-3.0",
+    "about": "MCP server for KiCad, connecting AI agents to schematic and PCB workflows, ERC/DRC validation, DFM checks, BOM analysis, and manufacturing preparation—with controlled edits and human-gated release workflows."
+   }
+  },
+  "omnilink-tech/omnisim": {
+   "id": 1226359480,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "An open-source robotics workshop for agents: simulate complete robots on high-fidelity physics, build digital twins, make the parts on CNC, laser and 3D-printer twins, connect simulation to real robots, and let AI agents program, test and debug it all, just by talking to it."
+   }
+  },
+  "Open-Source-Legal/OpenContracts": {
+   "id": 556553471,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "The open-source document backend for legal AI: ingestion, annotation, permissions, citation graph and agents behind GraphQL, REST and MCP. Part of the Open Source Legal stack."
+   }
+  },
+  "openaccountants/openaccountants": {
+   "id": 1206029526,
+   "kind": "skill",
+   "via": "skills and MCP server",
+   "license_class": "restricted",
+   "license_reason": "The code is AGPL-3.0, but the tax skills need a paid license for larger companies and for use inside products ([license](https://github.com/openaccountants/openaccountants/blob/HEAD/LICENSING.md)).",
+   "seen": {
+    "license": "AGPL-3.0",
+    "about": "Open tax skills for AI: 2,000+ skills for 190+ countries and states, every figure cited to the law. Works in ChatGPT, Claude, Cursor and any MCP client."
+   }
+  },
+  "OpenMontageInc/OpenMontage": {
+   "id": 1195360525,
+   "kind": "app",
+   "via": "skills",
+   "license_class": "open",
+   "license_reason": "AGPL-3.0",
+   "seen": {
+    "license": "AGPL-3.0",
+    "about": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering."
+   }
+  },
+  "OpenRaiser/PaperFit": {
+   "id": 1176901361,
+   "kind": "skill",
+   "via": "skills",
+   "needs": "LaTeX",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "📄 [Skill] Vision-in-the-loop LaTeX typesetting agent — auto-compile, render, diagnose, and fix paper layouts"
+   }
+  },
+  "owoevan-dev/music-skill": {
+   "id": 1442818066,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "An Agent Skill that writes original instrumental music as editable notes, then performs, mixes and masters it on free sampled instruments (CC0 or free for any use) and synthesizers. MIDI, stems and game loops; no audio-generation model."
+   }
+  },
+  "palmier-io/palmier-pro": {
+   "id": 1203468533,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "restricted",
+   "license_reason": "Releases after v0.7.6 are proprietary and their source is not published; the older source is GPL-3.0 ([license](https://github.com/palmier-io/palmier-pro/blob/HEAD/BINARY_LICENSE.md)).",
+   "seen": {
+    "license": "GPL-3.0",
+    "about": "macOS video editor built for AI"
+   }
+  },
+  "pascalorg/editor": {
+   "id": 1077819522,
+   "kind": "app",
+   "via": "MCP server and CLI",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI."
+   }
+  },
+  "pdovhomilja/nextcrm-app": {
+   "id": 663249691,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "The open-source, AI-native CRM you can self-host. CRM, projects, invoicing, documents, email and an MCP server for AI agents. Next.js + PostgreSQL."
+   }
+  },
+  "relaticle/relaticle": {
+   "id": 863069155,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "AGPL-3.0",
+   "seen": {
+    "license": "AGPL-3.0",
+    "about": "Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks and notes. REST API, self-hosted or cloud."
+   }
+  },
+  "Sam-AEC/aec-model-bridge": {
+   "id": 1129309515,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "Autodesk Revit or Rhino",
+   "license_class": "open",
+   "license_reason": "GPL-3.0",
+   "seen": {
+    "license": "GPL-3.0",
+    "about": "Open-source MCP server and native Revit add-in for model inspection, QA checks, and controlled AI-assisted changes."
+   }
+  },
+  "Scormave/gramps-web-mcp": {
+   "id": 1278376881,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "Gramps Web",
+   "license_class": "open",
+   "license_reason": "AGPL-3.0",
+   "seen": {
+    "license": "AGPL-3.0",
+    "about": "MCP server for Gramps Web. Gives AI agents structured, tool-based access to family trees through the Model Context Protocol. Built with .NET 10."
+   }
+  },
+  "sherwinvishesh/clara": {
+   "id": 1473781940,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP."
+   }
+  },
+  "skforecast/skforecast-ai": {
+   "id": 1224413254,
+   "kind": "library",
+   "via": "MCP server and plugin",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Python time series forecasting assistant built on skforecast: deterministic decisions, the script that ran, an optional LLM that explains them, and an MCP server for AI agents."
+   }
+  },
+  "slothflowlabs/duckle": {
+   "id": 1245355924,
+   "kind": "app",
+   "via": "MCP server and CLI",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Open-source ETL/ELT on DuckDB for every environment: build data pipelines on a visual canvas, in Python or in SQL, then run them self-hosted on your servers, in Docker or Kubernetes, or in any cloud. 440+ components: dbt, CDC, data quality, reverse ETL, lineage, Talend job import, MCP for AI agents. No account, no per-row billing."
+   }
+  },
+  "southleft/figma-console-mcp": {
+   "id": 1070285775,
+   "kind": "hosted-client",
+   "via": "MCP server",
+   "needs": "a Figma account",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Your design system as an API. Connect AI to Figma for extraction, creation, and debugging."
+   }
+  },
+  "storytold/photocraft": {
+   "id": 1398080271,
+   "kind": "app",
+   "via": "MCP server and CLI",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "PhotoCraft: An open-source photo editor written from scratch in pure Rust"
+   }
+  },
+  "szeider/mcp-solver": {
+   "id": 903561149,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Model Context Protocol (MCP) server for constraint optimization and solving\""
+   }
+  },
+  "tableau/tableau-mcp": {
+   "id": 976821922,
+   "kind": "hosted-client",
+   "via": "MCP server",
+   "needs": "Tableau Cloud or Server",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Tableau's official MCP Server. Helping agents see and understand data."
+   }
+  },
+  "tangency-labs/pcbcraft": {
+   "id": 1446206994,
+   "kind": "app",
+   "via": "MCP server and CLI",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Electronics design that feels like KiCad, built for people and agents to work on the same board"
+   }
+  },
+  "tangency-labs/solidcraft": {
+   "id": 1409246014,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP."
+   }
+  },
+  "Tanvir-Chowdhury/LucentEdit": {
+   "id": 1416579015,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Free, lightweight, open-source Photoshop + Illustrator alternative with a built-in MCP server for AI agents"
+   }
+  },
+  "taskade/mcp": {
+   "id": 990355747,
+   "kind": "hosted-client",
+   "via": "MCP server and skills",
+   "needs": "a Taskade account",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Official Taskade MCP server and agent plugin for task management and project management. Hosted remote MCP server, OAuth sign-in, every plan. Connect Claude, ChatGPT, Codex, Grok Build (formerly Cursor) or VS Code to your projects, tasks, AI agents, apps and workflow automation."
+   }
+  },
+  "taylorwilsdon/google_workspace_mcp": {
+   "id": 973788136,
+   "kind": "hosted-client",
+   "via": "MCP server and CLI",
+   "needs": "a Google account",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool"
+   }
+  },
+  "TNT-Likely/BeeCount": {
+   "id": 1051440251,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "restricted",
+   "license_reason": "Commercial use needs a paid license ([license](https://github.com/TNT-Likely/BeeCount/blob/HEAD/LICENSE_EN)).",
+   "seen": {
+    "license": "NOASSERTION",
+    "about": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP"
+   }
+  },
+  "tt-a1i/archify": {
+   "id": 1211139949,
+   "kind": "skill",
+   "via": "skill",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
+   }
+  },
+  "tw93/Kami": {
+   "id": 1216173720,
+   "kind": "skill",
+   "via": "skill and MCP server",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint."
+   }
+  },
+  "U-C4N/Autocad-MCP": {
+   "id": 1222347953,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "AutoCAD (or nothing extra for DXF files)",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "AutoCAD MCP server for AI agents (Claude, Cursor, any MCP client): 240+ tools to draw, edit and read DWG/DXF drawings. Live AutoCAD via COM, or headless with ezdxf — no AutoCAD needed. Mechanical sheets with ISO GD&T and tolerances, P&ID (ISA-5.1), floor plans, pipe and cable takeoffs."
+   }
+  },
+  "UpstageAI/korean-tax-calc-mcp": {
+   "id": 1408320141,
+   "kind": "app",
+   "via": "MCP server",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Korean tax calculator MCP server: corporate, income and VAT tax, non-resident withholding, foreign worker flat tax, expat cost recharge, foreign subsidiary dividends, branch and exit tax, transfer pricing. 139 tools with statute citations. | 한국 세금 계산·세무조정 MCP"
+   }
+  },
+  "vercel-labs/agent-browser": {
+   "id": 1132001614,
+   "kind": "app",
+   "via": "CLI, skill and MCP server",
+   "license_class": "open",
+   "license_reason": "Apache-2.0",
+   "seen": {
+    "license": "Apache-2.0",
+    "about": "Browser automation CLI for AI agents"
+   }
+  },
+  "Wh1isper/mcp-email-server": {
+   "id": 938111182,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "an IMAP mailbox",
+   "license_class": "open",
+   "license_reason": "BSD-3-Clause",
+   "seen": {
+    "license": "BSD-3-Clause",
+    "about": "Local multi-account email MCP server (IMAP/SMTP) for Claude Desktop, Claude Code, Codex, Cursor & OpenClaw — connect Gmail, iCloud, Fastmail, Proton Mail Bridge, QQ & 163 Mail with private credential storage and allowlists."
+   }
+  },
+  "wrong-nebula/sculta": {
+   "id": 1481116531,
+   "kind": "app",
+   "via": "MCP server, CLI and skill",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
+   }
+  },
+  "wzyn20051216/solidworks-automation-skill": {
+   "id": 1184045765,
+   "kind": "connector",
+   "via": "MCP server and skill",
+   "needs": "SolidWorks or AutoCAD",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Reliable AI Skill + MCP toolkit for agent-driven desktop CAD automation."
+   }
+  },
+  "yctimlin/mcp_excalidraw": {
+   "id": 949382051,
+   "kind": "app",
+   "via": "MCP server, CLI and skill",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync."
+   }
+  },
+  "yusong652/itasca-mcp": {
+   "id": 1155237595,
+   "kind": "connector",
+   "via": "MCP server",
+   "needs": "an ITASCA engine such as PFC or FLAC",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "MCP server connecting AI agents to ITASCA engines (PFC, FLAC, 3DEC, MPoint, MassFlow) — run geotechnical & geomechanics simulations through natural conversation"
+   }
+  },
+  "zachshallbetter/adobe-mcp": {
+   "id": 1027105458,
+   "kind": "connector",
+   "via": "MCP servers",
+   "needs": "the Adobe app you want to control",
+   "license_class": "open",
+   "license_reason": "MIT",
+   "seen": {
+    "license": "MIT",
+    "about": "Local MCP servers for Adobe InDesign, Illustrator, Photoshop, After Effects and Premiere Pro: 1,198 tools for AI assistants. Part of Creative MCP."
+   }
+  },
+  "zhoushoujianwork/easyeda-agent": {
+   "id": 1280115203,
+   "kind": "connector",
+   "via": "CLI, skill and MCP server",
+   "needs": "EasyEDA Pro",
+   "license_class": "open",
+   "license_reason": "MIT, except one ported folder under Apache-2.0 ([license](https://github.com/zhoushoujianwork/easyeda-agent/blob/HEAD/LICENSE))",
+   "seen": {
+    "license": "NOASSERTION",
+    "about": "嘉立创 EDA 专业版（EasyEDA Pro）开源 AI 自动化：原理图、PCB 布局布线与工程检查，支持 CLI / Agent Skill / MCP。配套 EdaDesk Desktop 内测版可下载体验。Open-source AI schematic and PCB automation for EasyEDA Pro."
+   }
+  }
+ }
 }

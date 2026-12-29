@@ -1,1717 +1,2305 @@
 {
  "3D modeling and CAD": [
   {
+   "why": "new",
    "repo": "scenario-labs/skills",
-   "stars": 6187,
+   "id": 1331882604,
+   "stars": 6192,
    "forks": 565,
    "created": "2026-08-12",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands con"
+   "archived": false,
+   "about": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity."
   },
   {
+   "why": "new",
    "repo": "sixtysevenlf/dsh-blender-plugin",
-   "stars": 2646,
+   "id": 1368569221,
+   "stars": 2647,
    "forks": 139,
    "created": "2026-09-13",
    "pushed": "2026-12-29",
    "license": "BSD-3-Clause",
-   "about": "DSH × Blender 直连插件 v3.0.6：15 个模型工具让 AI 驱动 GUI Blender（视口 / 自定义视角 / 无头 worker / 作业层 / 事务回滚 / 配方库），34 family / 228 op 契约层；npm 安装 + addon zip，GUI 优先、无头备用；dsh-TUI 选"
+   "archived": false,
+   "about": "DSH × Blender 直连插件 v3.0.6：15 个模型工具让 AI 驱动 GUI Blender（视口 / 自定义视角 / 无头 worker / 作业层 / 事务回滚 / 配方库），34 family / 228 op 契约层；npm 安装 + addon zip，GUI 优先、无头备用；dsh-TUI 选中 chip / @ 提及 / /blender，随包建模 skill，支持 WSL / Windows / macOS；已适配 MiniMax Code（stdio MCP + Skill）。"
   },
   {
+   "why": "new",
    "repo": "scenario-labs/blender-plugin",
+   "id": 1351289337,
    "stars": 2176,
    "forks": 236,
    "created": "2026-08-30",
    "pushed": "2026-12-28",
    "license": "GPL-3.0",
+   "archived": false,
    "about": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later."
   },
   {
+   "why": "new",
    "repo": "EL4CTEO/rust-blender-mcp",
-   "stars": 1818,
+   "id": 1482595583,
+   "stars": 1819,
    "forks": 137,
    "created": "2026-12-03",
    "pushed": "2026-12-23",
    "license": "Apache-2.0",
+   "archived": false,
    "about": "Blender MCP, in Rust. 20x faster tool calls."
   },
   {
+   "why": "new",
    "repo": "anomalyco/baku",
-   "stars": 1738,
-   "forks": 93,
+   "id": 1488610675,
+   "stars": 1742,
+   "forks": 94,
    "created": "2026-12-08",
    "pushed": "2026-12-29",
    "license": "NOASSERTION",
+   "archived": false,
    "about": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)"
   },
   {
+   "why": "new",
    "repo": "autonomous-ai/openharness",
+   "id": 1322671404,
    "stars": 1622,
    "forks": 173,
    "created": "2026-08-04",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "The ultimate harness for coding agents and beyond. All your agents. All your machines. One command center. Start with code, then follow your curiosity and build"
+   "archived": false,
+   "about": "The ultimate harness for coding agents and beyond. All your agents. All your machines. One command center. Start with code, then follow your curiosity and build across disciplines: CAD, circuits, robots, games and music."
   },
   {
+   "why": "new",
    "repo": "Yuan-ManX/ai-game-devtools",
+   "id": 616764080,
    "stars": 1458,
    "forks": 207,
    "created": "2023-03-21",
    "pushed": "2026-12-24",
    "license": "MIT",
-   "about": "Your AI Game Dev Hub. The ultimate resource hub for AI-powered game development tools. Discover cutting-edge LLMs, World Model, Agent, Code, Image, Texture, Sha"
+   "archived": false,
+   "about": "Your AI Game Dev Hub. The ultimate resource hub for AI-powered game development tools. Discover cutting-edge LLMs, World Model, Agent, Code, Image, Texture, Shader, 3D Model, Animation, Video, Audio, Music, Singing Voice and Analytics. 🔥"
   },
   {
+   "why": "new",
    "repo": "Pan-Chera/Multi-Agent-CAD",
+   "id": 1317515426,
    "stars": 1143,
    "forks": 111,
    "created": "2026-07-30",
    "pushed": "2026-11-04",
    "license": "MIT",
+   "archived": false,
    "about": "MAC (Multi-Agent CAD): A decoupled multi-agent framework for text-to-CAD generation via constrained test-time compute"
   }
  ],
  "Architecture and BIM": [
   {
+   "why": "new",
    "repo": "datadrivenconstruction/cad2data-Revit-IFC-DWG",
+   "id": 1005118642,
    "stars": 601,
    "forks": 123,
    "created": "2025-06-19",
    "pushed": "2026-12-28",
    "license": "NOASSERTION",
-   "about": "DDC Converters 2.0: RVT/RFA to GLB, IFC4 and JSONL; IFC to Excel; DWG to Excel, DXF and SVG. Offline CLI and desktop apps, n8n workflows and AI-agent instructio"
+   "archived": false,
+   "about": "DDC Converters 2.0: RVT/RFA to GLB, IFC4 and JSONL; IFC to Excel; DWG to Excel, DXF and SVG. Offline CLI and desktop apps, n8n workflows and AI-agent instructions."
   },
   {
+   "why": "new",
    "repo": "Bochyn/LiDAR-to-CAD",
+   "id": 1495508163,
    "stars": 146,
    "forks": 12,
    "created": "2026-12-13",
    "pushed": "2026-12-16",
    "license": "MIT",
+   "archived": false,
    "about": "An AI agent skill for interior LiDAR scans. Align a floor plan with a point cloud, review measurements, and build editable Rhino or Blender models."
   },
   {
+   "why": "new",
    "repo": "Matysh/houseplan-card",
+   "id": 1290210112,
    "stars": 131,
    "forks": 11,
    "created": "2026-07-05",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "House Plan — a Home Assistant integration: live 3D and 2D floor plan of your home. Draw it in the browser, follow lights, doors, sensors and robot vacuums in re"
+   "archived": false,
+   "about": "House Plan — a Home Assistant integration: live 3D and 2D floor plan of your home. Draw it in the browser, follow lights, doors, sensors and robot vacuums in real time and control devices right on the plan. An AI agent can draft a floor. No YAML."
   },
   {
+   "why": "new",
    "repo": "chuongmep/bim-skills",
+   "id": 1499286721,
    "stars": 104,
    "forks": 38,
    "created": "2026-12-16",
    "pushed": "2026-12-19",
    "license": "MIT",
+   "archived": false,
    "about": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source."
   },
   {
+   "why": "new",
    "repo": "bimproxy/bimproxy-mcp",
+   "id": 1491093767,
    "stars": 100,
    "forks": 1,
    "created": "2026-12-10",
    "pushed": "2026-12-24",
    "license": "Apache-2.0",
-   "about": "BIMproxy - Autodesk Revit MCP server. Connect Claude and other AI assistants to Revit to read, model and document your BIM model. Anonymization on by default. F"
+   "archived": false,
+   "about": "BIMproxy - Autodesk Revit MCP server. Connect Claude and other AI assistants to Revit to read, model and document your BIM model. Anonymization on by default. Free and open source (Apache-2.0)."
   },
   {
+   "why": "new",
    "repo": "Nikola1Davydov/AnalyzeTool",
+   "id": 805027188,
    "stars": 78,
    "forks": 21,
    "created": "2024-05-23",
    "pushed": "2026-12-14",
    "license": "Apache-2.0",
-   "about": "Free Revit 2025–2027 add-in: let Claude Code, Codex or any MCP client work in Revit, and build your own ribbon buttons in C# — compiled live, with a version his"
+   "archived": false,
+   "about": "Free Revit 2025–2027 add-in: let Claude Code, Codex or any MCP client work in Revit, and build your own ribbon buttons in C# — compiled live, with a version history each."
   },
   {
+   "why": "new",
    "repo": "Demolinator/revit-mcp-server",
+   "id": 1163945021,
    "stars": 57,
    "forks": 23,
    "created": "2026-02-22",
    "pushed": "2026-12-20",
    "license": "MIT",
-   "about": "MCP server for Autodesk Revit 2024/2025/2026/2027 via pyRevit — 48 tools for building design, editing, analysis, clash detection, MEP, interop, documentation, a"
+   "archived": false,
+   "about": "MCP server for Autodesk Revit 2024/2025/2026/2027 via pyRevit — 48 tools for building design, editing, analysis, clash detection, MEP, interop, documentation, and model persistence"
   },
   {
+   "why": "new",
    "repo": "ZihanDDD/BIMgent",
+   "id": 1004351029,
    "stars": 50,
    "forks": 7,
    "created": "2025-06-18",
    "pushed": "2026-10-22",
    "license": "GPL-3.0",
+   "archived": false,
    "about": "Implementation of BIMgent: Generating Building Information Models via Computer-use Agents"
   }
  ],
  "Video editing": [
   {
+   "why": "new",
    "repo": "hypit-ai/hypit",
-   "stars": 33779,
+   "id": 1316470719,
+   "stars": 33783,
    "forks": 4059,
    "created": "2026-07-29",
    "pushed": "2026-12-29",
    "license": "NOASSERTION",
-   "about": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get you"
+   "archived": false,
+   "about": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views."
   },
   {
+   "why": "new",
    "repo": "elysia395/dsh-wallpaper-engine",
-   "stars": 11399,
+   "id": 1336114531,
+   "stars": 11411,
    "forks": 156,
    "created": "2026-08-16",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；i"
+   "archived": false,
+   "about": "把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。"
   },
   {
+   "why": "new",
    "repo": "Alisa0808/vox-director",
-   "stars": 3815,
+   "id": 1296647613,
+   "stars": 3816,
    "forks": 483,
    "created": "2026-07-10",
    "pushed": "2026-10-05",
    "license": "MIT",
+   "archived": false,
    "about": "Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill."
   },
   {
+   "why": "new",
    "repo": "diffusionstudio/editor",
-   "stars": 3721,
+   "id": 1291928218,
+   "stars": 3722,
    "forks": 346,
    "created": "2026-07-07",
    "pushed": "2026-12-21",
    "license": "MPL-2.0",
+   "archived": false,
    "about": "The VS Code of video editing, built for agents."
   },
   {
+   "why": "new",
    "repo": "haidrrrry/claude-remotion-skill",
+   "id": 1268250339,
    "stars": 2071,
-   "forks": 275,
+   "forks": 276,
    "created": "2026-06-13",
    "pushed": "2026-12-24",
    "license": "MIT",
-   "about": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI vid"
+   "archived": false,
+   "about": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound design — from one prompt."
   },
   {
+   "why": "new",
    "repo": "veedstudio/open-edit",
+   "id": 1308795025,
    "stars": 1898,
    "forks": 125,
    "created": "2026-07-22",
    "pushed": "2026-12-14",
    "license": "Apache-2.0",
+   "archived": false,
    "about": "Open-source, agent-driven editing pipeline: create subtitles, motion graphics, slides, edit and render videos."
   },
   {
+   "why": "new",
    "repo": "xixihhhh/clipforge",
+   "id": 1189419041,
    "stars": 1794,
    "forks": 397,
    "created": "2026-03-23",
    "pushed": "2026-12-28",
    "license": "AGPL-3.0",
-   "about": "ClipForge（原带货剪手）｜开源短视频工具。免密钥用本地样片试改字幕和价格，导出 SRT、VTT 与剪映草稿。可选接入模型 API 生成新镜头，服务商可能计费。Open-source short video editor. Revise captions locally without a key. Option"
+   "archived": false,
+   "about": "ClipForge（原带货剪手）｜开源短视频工具。免密钥用本地样片试改字幕和价格，导出 SRT、VTT 与剪映草稿。可选接入模型 API 生成新镜头，服务商可能计费。Open-source short video editor. Revise captions locally without a key. Optional AI generation may incur provider fees."
   },
   {
+   "why": "new",
    "repo": "pireel/pireel",
+   "id": 1306443880,
    "stars": 1650,
    "forks": 147,
    "created": "2026-07-20",
    "pushed": "2026-12-18",
    "license": "AGPL-3.0",
+   "archived": false,
    "about": "Open-source AI video editor: captions, cuts, B-roll, export to Premiere and DaVinci. Drive it from any AI agent over MCP. A CapCut and ChatCut alternative."
   }
  ],
  "Photo and image editing": [
   {
+   "why": "new",
+   "repo": "3dneweraai/3d-new-era-ai",
+   "id": 1368938383,
+   "stars": 445,
+   "forks": 69,
+   "created": "2026-09-13",
+   "pushed": "2026-12-28",
+   "license": "Apache-2.0",
+   "archived": false,
+   "about": "Open-source home design and floor plan editor in Rust (a Sweet Home 3D alternative) with a built-in MCP server: your AI agent draws walls, furnishes rooms, checks lighting and ergonomics, and renders photos — live, on your own machine."
+  },
+  {
+   "why": "new",
    "repo": "kwhi6693-web/photo-abstract-editorial",
+   "id": 1328474181,
    "stars": 146,
    "forks": 5,
    "created": "2026-08-09",
    "pushed": "2026-11-12",
    "license": "AGPL-3.0",
+   "archived": false,
    "about": "Turn photos into source-faithful editorial artworks with an Agent Skill — adaptive layouts, controlled abstraction, and a Strict Fidelity composition path."
   },
   {
+   "why": "new",
    "repo": "HelpFreedom/slojka",
+   "id": 1289837195,
    "stars": 63,
    "forks": 8,
    "created": "2026-07-05",
    "pushed": "2026-12-22",
    "license": "GPL-3.0",
+   "archived": false,
    "about": "Слойка — AI-first графический редактор (Photoshop-style, WebGL2, SAM 2.1, polza.ai, Claude Code/MCP)"
   },
   {
+   "why": "new",
    "repo": "kingrishabdugar/fizzdoc",
+   "id": 1389997584,
    "stars": 57,
    "forks": 11,
    "created": "2026-09-27",
    "pushed": "2026-12-28",
    "license": "Apache-2.0",
-   "about": "101 free tools that run 100% in your browser: PDF editor, video editor, passport photo maker, QR code generator & scanner, AI background remover, speech to text"
+   "archived": false,
+   "about": "101 free tools that run 100% in your browser: PDF editor, video editor, passport photo maker, QR code generator & scanner, AI background remover, speech to text, PDF merge/compress/OCR, Word, Excel & PowerPoint. No uploads, works offline, 20 languages. Also an MCP server for AI agents."
   },
   {
+   "why": "new",
    "repo": "editmamei/editmamei",
+   "id": 1324550961,
    "stars": 34,
    "forks": 7,
    "created": "2026-08-05",
    "pushed": "2026-12-29",
    "license": "NOASSERTION",
-   "about": "AI photo editing in Photoshop, GIMP and PhotoCraft. Let AI do the parts of the edit you don't want to, layer by layer with real tools, and keep the final touche"
+   "archived": false,
+   "about": "AI photo editing in Photoshop, GIMP and PhotoCraft. Let AI do the parts of the edit you don't want to, layer by layer with real tools, and keep the final touches for yourself. No regenerated image, just a layered file. A desktop MCP server for Claude and other MCP-compatible AI apps, on Mac, Windows and Linux."
   },
   {
+   "why": "new",
    "repo": "Immersive-Media-Technologies/photoshop-mcp-imt",
+   "id": 1399031989,
    "stars": 32,
    "forks": 3,
    "created": "2026-10-01",
    "pushed": "2026-11-06",
    "license": "Apache-2.0",
-   "about": "Photoshop-MCP-IMT + SKILLS — Photoshop for AI agents. Works with every UI language Adobe ships and checks its work by sight. A large skills library, built for A"
+   "archived": false,
+   "about": "Photoshop-MCP-IMT + SKILLS — Photoshop for AI agents. Works with every UI language Adobe ships and checks its work by sight. A large skills library, built for Adobe's generative features (Generative Fill, Expand, Upscale, Firefly and partner models): 135 tools behind a 10-tool facade, a UXP bridge when Photoshop is modal. macOS + Windows."
   },
   {
+   "why": "new",
    "repo": "AJSMonty/adobe-mcp",
+   "id": 1300355483,
    "stars": 26,
    "forks": 1,
    "created": "2026-07-14",
    "pushed": "2026-12-17",
    "license": "MIT",
+   "archived": false,
    "about": "MCP server for Adobe Creative Cloud (AE, Photoshop, Illustrator, Premiere, Character Animator) with cross-app workflows and a self-learning knowledge base"
   }
  ],
  "Music and audio": [
   {
+   "why": "new",
    "repo": "microsoft/Resource2Skill",
+   "id": 1236957585,
    "stars": 671,
    "forks": 78,
    "created": "2026-05-12",
    "pushed": "2026-12-02",
    "license": "MIT",
-   "about": "A general framework for distilling human-created multimodal resources into reusable, executable skills that AI agents can browse, compose, and run, validated ac"
+   "archived": false,
+   "about": "A general framework for distilling human-created multimodal resources into reusable, executable skills that AI agents can browse, compose, and run, validated across diverse domains including web, PowerPoint, Excel, Blender, CAD, Unreal Engine 5, and REAPER-based music production."
   },
   {
+   "why": "new",
    "repo": "DojoCodingLabs/remotion-superpowers",
+   "id": 1153213024,
    "stars": 233,
    "forks": 45,
    "created": "2026-02-09",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "🎬 Full video production studio for Remotion — for Claude Code, Codex, Gemini CLI & any Agent Skills agent. AI voiceovers, music, stock footage, image/video gene"
+   "archived": false,
+   "about": "🎬 Full video production studio for Remotion — for Claude Code, Codex, Gemini CLI & any Agent Skills agent. AI voiceovers, music, stock footage, image/video generation, TikTok captions, transitions & AI review loop. 15 skills, 5 MCP servers. Free & open source by Dojo Coding."
   },
   {
+   "why": "new",
    "repo": "trafalmejo/OSCAR",
+   "id": 180245341,
    "stars": 201,
    "forks": 8,
    "created": "2019-04-08",
    "pushed": "2026-11-17",
    "license": "BSD-3-Clause",
-   "about": "OSCAR is a tool to create beautiful graphic user interaces (GUIs) to send OSC messages and control interactive installations (Resolume arena, Touch Designer, Ab"
+   "archived": false,
+   "about": "OSCAR is a tool to create beautiful graphic user interaces (GUIs) to send OSC messages and control interactive installations (Resolume arena, Touch Designer, Ableton, Processing, PD, UNITY, Unreal, etc). Let's create beautiful, responsive and touchable interfaces."
   },
   {
+   "why": "new",
    "repo": "wstierhout/ableton-live-mcp",
+   "id": 1297571002,
    "stars": 147,
    "forks": 26,
    "created": "2026-07-11",
    "pushed": "2026-11-30",
    "license": "MIT",
+   "archived": false,
    "about": "Control Ableton Live with 73 consolidated, typed MCP tools for MIDI, devices, arrangement, mixing, AI Ears audio analysis, and offline .als inspection."
   },
   {
+   "why": "new",
    "repo": "Goldwaterfung/Stratawright",
+   "id": 1319201916,
    "stars": 146,
    "forks": 18,
    "created": "2026-08-01",
    "pushed": "2026-11-12",
    "license": "MIT",
+   "archived": false,
    "about": "Stratawright is an agentic DAW that your AI agent (Claude Code, Cursor, Codex) can natively control so you can focus purely on making music."
   },
   {
+   "why": "new",
    "repo": "dreamrec/LivePilot",
+   "id": 1183796109,
    "stars": 116,
    "forks": 23,
    "created": "2026-03-17",
    "pushed": "2026-12-24",
    "license": "NOASSERTION",
-   "about": "Connect your AI client to Ableton Live 12. Shape notes, instruments, effects and arrangements; compare audio before keeping a change. 474 tools across 57 domain"
+   "archived": false,
+   "about": "Connect your AI client to Ableton Live 12. Shape notes, instruments, effects and arrangements; compare audio before keeping a change. 474 tools across 57 domains."
   },
   {
+   "why": "new",
    "repo": "xiaolaa2/ableton-copilot-mcp",
+   "id": 957419495,
    "stars": 94,
    "forks": 18,
    "created": "2025-03-30",
    "pushed": "2026-12-06",
    "license": "MIT",
-   "about": "An MCP server built on ableton-js enables AI assistants to control Ableton Live in real time, including Arrangement View operations such as song management, tra"
+   "archived": false,
+   "about": "An MCP server built on ableton-js enables AI assistants to control Ableton Live in real time, including Arrangement View operations such as song management, track control, MIDI editing, and audio recording, along with other capabilities."
   },
   {
+   "why": "new",
    "repo": "luolianst/tsov",
+   "id": 1404057058,
    "stars": 85,
    "forks": 10,
    "created": "2026-10-04",
    "pushed": "2026-12-28",
    "license": "AGPL-3.0",
+   "archived": false,
    "about": "An open-source, local-first DAW for making music with AI agents. Arrange in chat or connect your own agent via MCP, then edit every note in the piano roll."
   }
  ],
  "Office documents": [
   {
+   "why": "new",
    "repo": "qax-os/excelize",
-   "stars": 21199,
+   "id": 66841911,
+   "stars": 21200,
    "forks": 2023,
    "created": "2016-08-29",
    "pushed": "2026-12-29",
    "license": "BSD-3-Clause",
+   "archived": false,
    "about": "Go language library for reading and writing Microsoft Excel™ (XLAM / XLSM / XLSX / XLTM / XLTX) spreadsheets"
   },
   {
+   "why": "new",
    "repo": "mrnote-ai/MRNote",
-   "stars": 4759,
+   "id": 1480724426,
+   "stars": 4761,
    "forks": 277,
    "created": "2026-12-02",
    "pushed": "2026-12-20",
    "license": "AGPL-3.0",
-   "about": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPo"
+   "archived": false,
+   "about": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub)."
   },
   {
+   "why": "new",
    "repo": "XinaTian/MROffice",
+   "id": 1453006141,
    "stars": 4529,
    "forks": 159,
    "created": "2026-11-10",
    "pushed": "2026-12-23",
    "license": "AGPL-3.0",
-   "about": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF,"
+   "archived": false,
+   "about": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex."
   },
   {
+   "why": "new",
    "repo": "haris-musa/excel-mcp-server",
+   "id": 931365873,
    "stars": 4449,
-   "forks": 532,
+   "forks": 533,
    "created": "2025-02-12",
    "pushed": "2026-12-29",
    "license": "MIT",
+   "archived": false,
    "about": "Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and formulas. No Excel required."
   },
   {
+   "why": "new",
    "repo": "yb2460/harness-anything",
-   "stars": 3778,
+   "id": 1251086916,
+   "stars": 3779,
    "forks": 270,
    "created": "2026-05-27",
    "pushed": "2026-10-09",
    "license": "MIT",
+   "archived": false,
    "about": "Harness Anything - AI agent control hub: WPS, MS Office, Zotero, Photoshop, 47 CLI commands, 27 academic skills, SVG-to-PPTX"
   },
   {
+   "why": "new",
    "repo": "LingCore/WinShun",
-   "stars": 2664,
+   "id": 1409660690,
+   "stars": 2673,
    "forks": 172,
    "created": "2026-10-08",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-te"
+   "archived": false,
+   "about": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative."
   },
   {
+   "why": "new",
    "repo": "deusyu/translate-book",
-   "stars": 2653,
+   "id": 1182353280,
+   "stars": 2655,
    "forks": 305,
    "created": "2026-03-15",
    "pushed": "2026-12-28",
    "license": "MIT",
-   "about": "Open-source Agent Skill and CLI toolkit for translating entire books with AI. Use Claude Code, Codex, Cursor, OpenClaw or your own agent. Import EPUB, PDF, DOCX"
+   "archived": false,
+   "about": "Open-source Agent Skill and CLI toolkit for translating entire books with AI. Use Claude Code, Codex, Cursor, OpenClaw or your own agent. Import EPUB, PDF, DOCX or Markdown and compare each paragraph with its translation in bilingual HTML."
   },
   {
+   "why": "new",
    "repo": "dream-num/officelab",
+   "id": 1334011664,
    "stars": 2204,
-   "forks": 240,
+   "forks": 241,
    "created": "2026-08-14",
-   "pushed": "2026-12-26",
+   "pushed": "2026-12-29",
    "license": "Apache-2.0",
-   "about": "Manage the Office content your agents create. An open-source, self-hosted workspace where people and AI agents edit, collaborate, and review changes. Built with"
+   "archived": false,
+   "about": "Manage the Office content your agents create. An open-source, self-hosted workspace where people and AI agents edit, collaborate, and review changes. Built with Univer Office SDK."
   }
  ],
  "PDF editing and forms": [
   {
+   "why": "new",
    "repo": "chrisryugj/kordoc",
+   "id": 1194353632,
    "stars": 3430,
    "forks": 610,
    "created": "2026-03-28",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, H"
+   "archived": false,
+   "about": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server."
   },
   {
+   "why": "new",
    "repo": "papersgpt/papersgpt-for-zotero",
+   "id": 892394936,
    "stars": 2742,
    "forks": 98,
    "created": "2024-11-22",
    "pushed": "2026-12-22",
    "license": "AGPL-3.0",
-   "about": "AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. GPT-6.3, Claude Opus/Sonnet 5.6, Minimax M4, 3"
+   "archived": false,
+   "about": "AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. GPT-6.3, Claude Opus/Sonnet 5.6, Minimax M4, 30+ LLMs or fully local. MCP server built in."
   },
   {
+   "why": "new",
    "repo": "LingCore/WinShun",
-   "stars": 2665,
+   "id": 1409660690,
+   "stars": 2673,
    "forks": 172,
    "created": "2026-10-08",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-te"
+   "archived": false,
+   "about": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative."
   },
   {
+   "why": "new",
    "repo": "KrisWuli006/k-graph-saas",
-   "stars": 1931,
-   "forks": 91,
+   "id": 1490630298,
+   "stars": 1930,
+   "forks": 92,
    "created": "2026-12-10",
    "pushed": "2026-12-26",
    "license": "MIT",
-   "about": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hyb"
+   "archived": false,
+   "about": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server."
   },
   {
+   "why": "new",
    "repo": "rapi-doc/RapiDoc",
+   "id": 165951750,
    "stars": 1926,
    "forks": 327,
    "created": "2019-01-16",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "RapiDoc: open-source tools for OpenAPI and Arazzo: the <rapi-doc> web component for interactive API references, a docs-as-code developer portal, a mock server, "
+   "archived": false,
+   "about": "RapiDoc: open-source tools for OpenAPI and Arazzo: the <rapi-doc> web component for interactive API references, a docs-as-code developer portal, a mock server, Arazzo workflows, PDFs and MCP"
   },
   {
+   "why": "new",
    "repo": "TargetZero1/paperbat",
-   "stars": 1379,
-   "forks": 96,
+   "id": 1490382567,
+   "stars": 1385,
+   "forks": 97,
    "created": "2026-12-09",
    "pushed": "2026-12-29",
    "license": "MIT",
+   "archived": false,
    "about": "Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server."
   },
   {
+   "why": "new",
    "repo": "Rimagination/scansci-pdf",
+   "id": 1227531617,
    "stars": 1355,
    "forks": 123,
    "created": "2026-05-02",
    "pushed": "2026-12-28",
    "license": "MIT",
+   "archived": false,
    "about": "用 DOI、arXiv 链接或文献清单批量下载可访问的论文 PDF，导出引用。Academic paper search, batch PDF download and citation export via MCP server, CLI or agent skill."
   },
   {
+   "why": "new",
    "repo": "StanislavV01/pdfctx",
-   "stars": 1216,
+   "id": 1473841698,
+   "stars": 1215,
    "forks": 20,
    "created": "2026-11-27",
    "pushed": "2026-12-27",
    "license": "MIT",
-   "about": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms "
+   "archived": false,
+   "about": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search."
   }
  ],
  "Diagrams": [
   {
+   "why": "new",
    "repo": "massCodeIO/massCode",
+   "id": 475337801,
    "stars": 7145,
    "forks": 295,
    "created": "2022-03-29",
    "pushed": "2026-12-28",
    "license": "AGPL-3.0",
-   "about": "Local-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excalidraw drawings, math notebook, dev tools, BYOK/local AI, and"
+   "archived": false,
+   "about": "Local-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excalidraw drawings, math notebook, dev tools, BYOK/local AI, and a local MCP server for Claude Code & Cursor."
   },
   {
+   "why": "new",
    "repo": "plannotator/effective-html",
-   "stars": 4526,
+   "id": 1264478656,
+   "stars": 4527,
    "forks": 300,
    "created": "2026-06-09",
    "pushed": "2026-12-24",
    "license": "MIT",
+   "archived": false,
    "about": "Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams."
   },
   {
+   "why": "new",
    "repo": "zhitongblog/solomd",
+   "id": 1204488303,
    "stars": 2055,
-   "forks": 161,
+   "forks": 162,
    "created": "2026-04-08",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "Free open-source Typora & Obsidian alternative (~15 MB, Tauri/Rust). Pure WYSIWYG, whole-note mindmap, tldraw/Excalidraw whiteboards, 5-platform E2EE sync, 9-fo"
+   "archived": false,
+   "about": "Free open-source Typora & Obsidian alternative (~15 MB, Tauri/Rust). Pure WYSIWYG, whole-note mindmap, tldraw/Excalidraw whiteboards, 5-platform E2EE sync, 9-format export, local AI & 16-tool MCP server."
   },
   {
+   "why": "new",
    "repo": "Aryanutkarsh/SeeCode",
-   "stars": 1335,
+   "id": 1402218524,
+   "stars": 1336,
    "forks": 108,
    "created": "2026-10-02",
    "pushed": "2026-12-25",
    "license": "MIT",
+   "archived": false,
    "about": "Animated, explorable diagrams for Claude and other coding agents, from a short JSON spec."
   },
   {
+   "why": "new",
    "repo": "ythx-101/live-panel-skill",
+   "id": 1403431984,
    "stars": 900,
    "forks": 114,
    "created": "2026-10-03",
    "pushed": "2026-11-12",
    "license": "MIT",
-   "about": "Agent skill + renderer: turn one JSON config (or an Excalidraw file) into an animated architecture diagram — terminal-style live panel or pastel infographic — a"
+   "archived": false,
+   "about": "Agent skill + renderer: turn one JSON config (or an Excalidraw file) into an animated architecture diagram — terminal-style live panel or pastel infographic — as mp4 or a looping web page. 动态架构图 / agent 架构动图，适配 X 与小红书。"
   },
   {
+   "why": "new",
    "repo": "bybit-exchange/svg-diagram",
+   "id": 1333155576,
    "stars": 711,
    "forks": 51,
    "created": "2026-08-13",
    "pushed": "2026-09-03",
    "license": "MIT",
+   "archived": false,
    "about": "Agent skill that draws architecture, flowchart, sequence, data-flow and lifecycle diagrams as hand-placed SVG, to one linted house style."
   },
   {
+   "why": "new",
    "repo": "Will-hxw/drawio-diagram-builder",
+   "id": 1284445635,
    "stars": 436,
    "forks": 13,
    "created": "2026-06-29",
    "pushed": "2026-12-22",
    "license": "MIT",
+   "archived": false,
    "about": "Portable agent skill for research-style editable draw.io diagrams and screenshot-driven refinement"
   },
   {
+   "why": "new",
    "repo": "tonyzedginidze/svgdiagram",
-   "stars": 368,
+   "id": 1496984658,
+   "stars": 370,
    "forks": 27,
    "created": "2026-12-14",
    "pushed": "2026-12-26",
    "license": "NOASSERTION",
+   "archived": false,
    "about": "1,073 publication-grade SVG diagram templates - local CLI, stdio MCP server, Agent Skill, and JS SDK. An open-source alternative to Napkin."
   }
  ],
  "UI and brand design": [
   {
+   "why": "new",
    "repo": "meta/astryx",
-   "stars": 38199,
-   "forks": 2904,
+   "id": 1131202426,
+   "stars": 38205,
+   "forks": 2905,
    "created": "2026-01-09",
    "pushed": "2026-12-29",
    "license": "MIT",
+   "archived": false,
    "about": "An open source design system that's fully customizable and agent ready"
   },
   {
+   "why": "new",
    "repo": "Manavarya09/design-extract",
-   "stars": 5442,
+   "id": 1211361116,
+   "stars": 5443,
    "forks": 447,
    "created": "2026-04-15",
    "pushed": "2026-12-28",
    "license": "MIT",
-   "about": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-plat"
+   "archived": false,
+   "about": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+."
   },
   {
+   "why": "new",
    "repo": "oil-oil/oil-ui",
-   "stars": 4946,
+   "id": 1396939768,
+   "stars": 4949,
    "forks": 289,
    "created": "2026-09-30",
    "pushed": "2026-12-22",
    "license": "MIT",
-   "about": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent "
+   "archived": false,
+   "about": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。"
   },
   {
+   "why": "new",
    "repo": "glincker/thesvg",
-   "stars": 3626,
+   "id": 1175458728,
+   "stars": 3627,
    "forks": 303,
    "created": "2026-03-07",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "The open SVG brand library: 8,100+ brand logos and cloud icons (AWS, Azure, GCP) as official SVG. Search, copy, ship via npm, CDN, CLI, React, Vue, Svelte, Figm"
+   "archived": false,
+   "about": "The open SVG brand library: 8,100+ brand logos and cloud icons (AWS, Azure, GCP) as official SVG. Search, copy, ship via npm, CDN, CLI, React, Vue, Svelte, Figma, VS Code, Raycast and MCP. Free, MIT, no gatekeeping."
   },
   {
+   "why": "new",
    "repo": "plugin87/ux-ui-agent-skills",
+   "id": 1183286798,
    "stars": 3382,
    "forks": 331,
    "created": "2026-03-16",
    "pushed": "2026-12-24",
    "license": "MIT",
-   "about": "Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework cod"
+   "archived": false,
+   "about": "Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework code, and 52 gates that fail the build instead of taking the agent's word for it."
   },
   {
+   "why": "new",
    "repo": "dominikmartn/nothing-design-skill",
+   "id": 1198074335,
    "stars": 2975,
    "forks": 173,
    "created": "2026-04-01",
    "pushed": "2026-11-10",
    "license": "MIT",
+   "archived": false,
    "about": "A Claude Code skill for generating UI in the Nothing design language. Monochrome, typographic, industrial."
   },
   {
+   "why": "new",
    "repo": "vuesion/vuesion",
+   "id": 111245305,
    "stars": 2871,
    "forks": 385,
    "created": "2017-11-18",
    "pushed": "2026-10-23",
    "license": "MIT",
-   "about": "The original open-source Vuesion 5: a Nuxt 3 boilerplate with design system, Storybook, Figma UI kit, authentication and testing. MIT licensed, no longer mainta"
+   "archived": false,
+   "about": "The original open-source Vuesion 5: a Nuxt 3 boilerplate with design system, Storybook, Figma UI kit, authentication and testing. MIT licensed, no longer maintained. Active development continues as the commercial Vuesion on Nuxt 4 with workspaces, billing and AI agent skills."
   },
   {
+   "why": "new",
    "repo": "figma/mcp-server-guide",
+   "id": 1032420465,
    "stars": 2679,
    "forks": 254,
    "created": "2025-08-05",
    "pushed": "2026-12-17",
    "license": null,
+   "archived": false,
    "about": "A guide on how to use the Figma MCP server"
   }
  ],
  "Circuit boards and electronics": [
   {
+   "why": "new",
    "repo": "autonomous-ai/openharness",
+   "id": 1322671404,
    "stars": 1622,
    "forks": 173,
    "created": "2026-08-04",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "The ultimate harness for coding agents and beyond. All your agents. All your machines. One command center. Start with code, then follow your curiosity and build"
+   "archived": false,
+   "about": "The ultimate harness for coding agents and beyond. All your agents. All your machines. One command center. Start with code, then follow your curiosity and build across disciplines: CAD, circuits, robots, games and music."
   },
   {
+   "why": "new",
    "repo": "hridaya423/kelvin",
-   "stars": 1269,
+   "id": 1482564197,
+   "stars": 1273,
    "forks": 137,
    "created": "2026-12-03",
    "pushed": "2026-12-29",
    "license": "GPL-3.0",
+   "archived": false,
    "about": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents."
   },
   {
+   "why": "new",
    "repo": "arwidcool/BetterSPICE",
+   "id": 1449394872,
    "stars": 908,
    "forks": 77,
    "created": "2026-11-07",
    "pushed": "2026-12-24",
    "license": "NOASSERTION",
-   "about": "Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and th"
+   "archived": false,
+   "about": "Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice import, MCP server for AI agents."
   },
   {
+   "why": "new",
    "repo": "cascode-ai/analog-canvas",
+   "id": 1325418450,
    "stars": 257,
    "forks": 55,
    "created": "2026-08-06",
    "pushed": "2026-12-24",
    "license": "AGPL-3.0",
+   "archived": false,
    "about": "Circuit design assets, SPICE fixtures, and an auditable Agent workflow"
   },
   {
+   "why": "new",
    "repo": "pyl312/pcb-knowledge-agent",
+   "id": 1492267375,
    "stars": 215,
    "forks": 26,
    "created": "2026-12-11",
    "pushed": "2026-12-28",
    "license": "MIT",
+   "archived": false,
    "about": "知识库增强的pcb设计agent"
   },
   {
+   "why": "new",
    "repo": "hminhphi/kicad-pcb-workflow",
+   "id": 1475920197,
    "stars": 200,
-   "forks": 15,
+   "forks": 16,
    "created": "2026-11-28",
    "pushed": "2026-11-28",
    "license": "MIT",
-   "about": "Agent skills (Claude Code, Codex, OpenCode, Antigravity) for PCB design with KiCad + the KiCad MCP server: workflow, scripts, self-routing, verification, curren"
+   "archived": false,
+   "about": "Agent skills (Claude Code, Codex, OpenCode, Antigravity) for PCB design with KiCad + the KiCad MCP server: workflow, scripts, self-routing, verification, current check, fab export, lessons learned"
   },
   {
+   "why": "new",
    "repo": "HeyPCB/heypcb-mcp",
-   "stars": 130,
-   "forks": 18,
+   "id": 1416122814,
+   "stars": 131,
+   "forks": 19,
    "created": "2026-10-12",
    "pushed": "2026-12-21",
    "license": "MIT",
+   "archived": false,
    "about": "HeyPCB for AI agents: an MCP server that gives Claude Code, Codex, Cursor and claude.ai a PCB engineer. npx -y @heypcb/mcp"
   },
   {
+   "why": "new",
    "repo": "kudoumakoto6523-design/proteus-skills",
+   "id": 1325121614,
    "stars": 116,
    "forks": 3,
    "created": "2026-08-06",
    "pushed": "2026-09-20",
    "license": "NOASSERTION",
+   "archived": false,
    "about": "AI agent skill for creating, editing and simulating real Proteus circuit projects. It would save lots of EE students"
   }
  ],
  "Maps and GIS": [
   {
+   "why": "new",
    "repo": "hopechen067/MapStage",
+   "id": 1330646326,
    "stars": 582,
    "forks": 82,
    "created": "2026-08-11",
    "pushed": "2026-12-20",
    "license": "MIT",
+   "archived": false,
    "about": "MapStage: a narrative map stage for historical videos. MapLibre engine + agent skill, antique parchment look, routes, place names, seek(t) frame capture."
   },
   {
+   "why": "new",
    "repo": "SyphoDev-yt/roblox-ai-skills",
-   "stars": 566,
+   "id": 1408882799,
+   "stars": 568,
    "forks": 77,
    "created": "2026-10-07",
    "pushed": "2026-12-10",
    "license": "NOASSERTION",
-   "about": "Free Roblox AI skills for Claude Code (also Codex, Cursor, Gemini CLI): 18 agent skills to make Roblox games with AI - Luau code, UI, maps, 3D models, VFX, SFX,"
+   "archived": false,
+   "about": "Free Roblox AI skills for Claude Code (also Codex, Cursor, Gemini CLI): 18 agent skills to make Roblox games with AI - Luau code, UI, maps, 3D models, VFX, SFX, animation, cutscenes, game ideas, analytics. From SyphoDev on YouTube."
   },
   {
+   "why": "new",
    "repo": "cablate/mcp-google-map",
+   "id": 937106681,
    "stars": 524,
    "forks": 96,
    "created": "2025-02-22",
    "pushed": "2026-10-22",
    "license": "MIT",
+   "archived": false,
    "about": "18 Google Maps tools and 3 Agent Skills for place search, routes, travel planning, and local SEO—via MCP or standalone CLI."
   },
   {
+   "why": "new",
    "repo": "styler-ai/ProjectAtlas",
+   "id": 1126260775,
    "stars": 518,
    "forks": 16,
    "created": "2026-01-01",
    "pushed": "2026-12-23",
    "license": "MIT",
-   "about": "Every file not opened. Every folder not explored. Tokens saved. A local repository map for coding agents: purposes, source, symbols, and dependencies. Native Ru"
+   "archived": false,
+   "about": "Every file not opened. Every folder not explored. Tokens saved. A local repository map for coding agents: purposes, source, symbols, and dependencies. Native Rust CLI and MCP, isolated worktrees, and subagent hooks."
   },
   {
+   "why": "new",
    "repo": "MaxFreedomPollard/Compartment",
+   "id": 1306651494,
    "stars": 470,
    "forks": 9,
    "created": "2026-07-20",
    "pushed": "2026-12-28",
    "license": "Apache-2.0",
+   "archived": false,
    "about": "Encrypted, fully offline agentic memory. One click install, GUI w/ memory map, all OS and agents. Superior memory creation, storage and retrieval."
   },
   {
+   "why": "new",
    "repo": "NVIDIA/GeoNeMo",
-   "stars": 369,
+   "id": 1465810002,
+   "stars": 370,
    "forks": 63,
    "created": "2026-11-20",
    "pushed": "2026-12-01",
    "license": "Apache-2.0",
-   "about": "The GeoNeMo Toolkit turns general-purpose AI agents into Geospatial Agents. It gives them the skills, knowledge, tools and agent designs to understand and act o"
+   "archived": false,
+   "about": "The GeoNeMo Toolkit turns general-purpose AI agents into Geospatial Agents. It gives them the skills, knowledge, tools and agent designs to understand and act on geospatial data."
   },
   {
+   "why": "new",
    "repo": "sparkgeo/geo-mcp-servers",
+   "id": 1320824737,
    "stars": 285,
    "forks": 62,
    "created": "2026-08-02",
    "pushed": "2026-12-26",
    "license": "MIT",
-   "about": "A curated, tracked list of Model Context Protocol (MCP) servers for geospatial, GIS, mapping, and earth-observation work — geocoding, routing, PostGIS, STAC/ima"
+   "archived": false,
+   "about": "A curated, tracked list of Model Context Protocol (MCP) servers for geospatial, GIS, mapping, and earth-observation work — geocoding, routing, PostGIS, STAC/imagery, QGIS/ArcGIS, weather, and the commercial location platforms."
   },
   {
+   "why": "new",
    "repo": "lotchuazzz-crypto/papergraph-mcp",
+   "id": 1354377874,
    "stars": 277,
    "forks": 4,
    "created": "2026-09-02",
    "pushed": "2026-10-18",
    "license": "MIT",
-   "about": "PaperGraph MCP turns math papers into evidence-grounded reading maps for AI agents: extract results, trace proof evidence, plan reading order, and review extern"
+   "archived": false,
+   "about": "PaperGraph MCP turns math papers into evidence-grounded reading maps for AI agents: extract results, trace proof evidence, plan reading order, and review external dependencies without guessing."
   }
  ],
  "Statistics and experiments": [
   {
+   "why": "new",
    "repo": "Jiyuan-Tan/CausalSmith",
+   "id": 1307059497,
    "stars": 81,
    "forks": 10,
    "created": "2026-07-20",
    "pushed": "2026-12-15",
    "license": "Apache-2.0",
+   "archived": false,
    "about": "A Formally Grounded, Self-Improving Agentic Framework for Automated Research in Causal Inference"
   },
   {
+   "why": "new",
    "repo": "burgermato/metric-guard-agent",
+   "id": 1512055853,
    "stars": 68,
    "forks": 0,
    "created": "2026-12-26",
    "pushed": "2026-12-27",
    "license": "MIT",
+   "archived": false,
    "about": "Deterministic statistical guardrails (2σ + Robust MAD, LMDI-I, SQL Period Audit), Agent Skill, MCP Server & 33-case Eval for metric anomaly analysis."
   },
   {
+   "why": "new",
    "repo": "Researchzy/Researchzy-academic-skills",
+   "id": 1441608973,
    "stars": 36,
    "forks": 3,
    "created": "2026-11-01",
    "pushed": "2026-12-19",
    "license": "Apache-2.0",
-   "about": "Agent skills for academic research: search 250M real papers, get lawful full text, read papers closely, build Paper Cards, review statistics and draft reviewer "
+   "archived": false,
+   "about": "Agent skills for academic research: search 250M real papers, get lawful full text, read papers closely, build Paper Cards, review statistics and draft reviewer responses. For Claude Code, Codex, Cursor and any Agent Skills host."
   },
   {
+   "why": "new",
    "repo": "eater2/ai_agents_api_library",
+   "id": 1385624519,
    "stars": 33,
    "forks": 36,
    "created": "2026-09-24",
    "pushed": "2026-12-28",
    "license": "NOASSERTION",
-   "about": "Verified catalog of 300+ APIs and MCP servers with opinions and statistics so that AI agents can call after a one-time API key/OAuth setup. JSON, llms.txt and a"
+   "archived": false,
+   "about": "Verified catalog of 300+ APIs and MCP servers with opinions and statistics so that AI agents can call after a one-time API key/OAuth setup. JSON, llms.txt and an MCP server for agents."
   }
  ],
  "Forecasting": [
   {
+   "why": "new",
    "repo": "microsoft/finnts",
+   "id": 382409450,
    "stars": 284,
    "forks": 60,
    "created": "2021-07-02",
    "pushed": "2026-12-25",
    "license": "NOASSERTION",
-   "about": "Microsoft Finance Time Series Forecasting Framework (FinnTS) is a forecasting package that utilizes cutting-edge time series forecasting and parallelization on "
+   "archived": false,
+   "about": "Microsoft Finance Time Series Forecasting Framework (FinnTS) is a forecasting package that utilizes cutting-edge time series forecasting and parallelization on the cloud to produce accurate forecasts for financial data."
   },
   {
+   "why": "new",
    "repo": "FlorianBruniaux/ccboard",
+   "id": 1147778578,
    "stars": 108,
    "forks": 12,
    "created": "2026-02-02",
    "pushed": "2026-11-26",
    "license": "MIT",
-   "about": "Monitor Claude Code sessions, costs, config, hooks, agents & MCP servers from a single Rust binary — TUI (9 tabs) + Web interface with live process tracking, bu"
+   "archived": false,
+   "about": "Monitor Claude Code sessions, costs, config, hooks, agents & MCP servers from a single Rust binary — TUI (9 tabs) + Web interface with live process tracking, budget alerts, and 30-day forecasting"
   },
   {
+   "why": "new",
    "repo": "mickyarun/glideship",
+   "id": 1191928497,
    "stars": 32,
    "forks": 5,
    "created": "2026-03-25",
    "pushed": "2026-12-28",
    "license": "Apache-2.0",
-   "about": "Glideship (formerly Bodhiorchard) is the open-source, self-hosted alternative to Jira and Linear for AI-native software teams. Specialised agents draft every sp"
+   "archived": false,
+   "about": "Glideship (formerly Bodhiorchard) is the open-source, self-hosted alternative to Jira and Linear for AI-native software teams. Specialised agents draft every spec, forecast cycle times, and reason over your real repositories, commits, and pull requests — replacing story points, standups, and stale tickets so engineers can focus on building."
   },
   {
+   "why": "new",
    "repo": "angeliefu396-oss/falsify",
+   "id": 1433030562,
    "stars": 28,
    "forks": 1,
    "created": "2026-10-25",
    "pushed": "2026-10-25",
    "license": "MIT",
+   "archived": false,
    "about": "FALSIFY · 证伪 — 先证伪，再决定。A portable reasoning kernel: evidence layering, falsifiers, and a tamper-evident forecast ledger for any AI agent."
   }
  ],
  "Dashboards and BI": [
   {
+   "why": "new",
    "repo": "chrisleekr/binance-trading-bot",
+   "id": 286488508,
    "stars": 5651,
    "forks": 1165,
    "created": "2020-08-10",
    "pushed": "2026-12-26",
    "license": "Apache-2.0",
+   "archived": false,
    "about": "Automated Binance trading bot with pluggable strategies, historical backtesting, a live dashboard, and connect an AI agent over MCP"
   },
   {
+   "why": "new",
    "repo": "spiculedata/saiku",
+   "id": 2521861,
    "stars": 1342,
    "forks": 662,
    "created": "2011-10-05",
    "pushed": "2026-12-29",
    "license": "Apache-2.0",
+   "archived": false,
    "about": "Open-source semantic layer: one cube for Excel (MDX/XMLA), dashboards, and AI agents (MCP). Mondrian + Apache Calcite."
   },
   {
+   "why": "new",
    "repo": "datagallery-ai/dataagent",
+   "id": 1273054934,
    "stars": 668,
    "forks": 127,
    "created": "2026-06-18",
    "pushed": "2026-12-29",
    "license": "Apache-2.0",
-   "about": "DataFoundry is an open-source AI workbench for data analysis, unifying data sources, knowledge, tools, and agent runtime into a governed workspace for interacti"
+   "archived": false,
+   "about": "DataFoundry is an open-source AI workbench for data analysis, unifying data sources, knowledge, tools, and agent runtime into a governed workspace for interactive analytics."
   },
   {
+   "why": "new",
    "repo": "maxanatsko/mcp-engine-public",
+   "id": 1086615978,
    "stars": 257,
    "forks": 66,
    "created": "2025-10-30",
    "pushed": "2026-11-19",
    "license": "NOASSERTION",
-   "about": "The SemanticOps MCP (formerly MCP Engine) is a Power BI tool that lets AI assistants like Claude interact with your Power BI models programmatically: read your "
+   "archived": false,
+   "about": "The SemanticOps MCP (formerly MCP Engine) is a Power BI tool that lets AI assistants like Claude interact with your Power BI models programmatically: read your model structure, run DAX queries, modify your semantic model, and perform advanced analytics - all through natural conversation."
   },
   {
+   "why": "new",
    "repo": "liam-machine/erd-studio",
+   "id": 1143599301,
    "stars": 183,
    "forks": 16,
    "created": "2026-01-27",
    "pushed": "2026-12-28",
    "license": "NOASSERTION",
-   "about": "Logical data modeling in Git, stored as DBML, an open format. Draw ERDs in VS Code as files your AI assistant reads and writes. Import DBML, SQL or Power BI; co"
+   "archived": false,
+   "about": "Logical data modeling in Git, stored as DBML, an open format. Draw ERDs in VS Code as files your AI assistant reads and writes. Import DBML, SQL or Power BI; compare with dbt."
   },
   {
+   "why": "new",
+   "repo": "HorizunGroup/horizun-revit-mcp",
+   "id": 1319826567,
+   "stars": 153,
+   "forks": 23,
+   "created": "2026-08-02",
+   "pushed": "2026-12-21",
+   "license": "Apache-2.0",
+   "archived": false,
+   "about": "Revit MCP server for Revit 2023–2027. Lets Claude, ChatGPT, Codex or any MCP client read, model, document and audit a Revit project; every write is rehearsed first and read back after the commit. Free and open source (Apache-2.0); a Pro edition and sister MCPs for Navisworks, Civil 3D, Power BI and MS Project are at horizunhub.com."
+  },
+  {
+   "why": "new",
    "repo": "sulaiman013/powerbi-mcp",
+   "id": 1005884750,
    "stars": 129,
    "forks": 53,
    "created": "2025-06-21",
    "pushed": "2026-11-11",
    "license": "MIT",
+   "archived": false,
    "about": "MCP server for natural language interaction with Power BI datasets"
   },
   {
+   "why": "new",
    "repo": "microsoft/AI-in-One-Dashboard",
+   "id": 1078212908,
    "stars": 117,
    "forks": 25,
    "created": "2025-10-17",
    "pushed": "2026-12-28",
    "license": "NOASSERTION",
-   "about": "Free Power BI dashboard for Microsoft 365 Copilot, Copilot Chat and agent adoption. Nearly 20 report pages on usage, adoption, habits, agent health and licensin"
-  },
-  {
-   "repo": "visivo-io/visivo",
-   "stars": 104,
-   "forks": 14,
-   "created": "2023-03-23",
-   "pushed": "2026-12-28",
-   "license": "GPL-3.0",
-   "about": "✨ Build dashboards with end-to-end version control. 🔋 CLI w/ batteries included, no infra required. Develop on your laptop for instant results, deploy changes s"
+   "archived": false,
+   "about": "Free Power BI dashboard for Microsoft 365 Copilot, Copilot Chat and agent adoption. Nearly 20 report pages on usage, adoption, habits, agent health and licensing, with row-level security and privacy controls built in. SharePoint, Local CSV and Fabric OneLake editions. Data exported & prepared by the aka.ms/PAX tool and it never leaves your tenant."
   }
  ],
  "Data pipelines": [
   {
+   "why": "new",
    "repo": "dbt-labs/dbt-charts",
+   "id": 1334499503,
    "stars": 622,
    "forks": 21,
    "created": "2026-08-14",
    "pushed": "2026-12-29",
    "license": "Apache-2.0",
+   "archived": false,
    "about": "Declarative YAML around SQL for dbt-native dashboards: easy for agents to write, easy for humans to audit."
   },
   {
+   "why": "new",
    "repo": "pragunbhutani/dbt-llm-agent",
+   "id": 755860108,
    "stars": 180,
    "forks": 32,
    "created": "2024-02-11",
    "pushed": "2026-09-06",
    "license": "MIT",
+   "archived": false,
    "about": "LLM based AI Agent to automate Data Analysis for dbt projects with remote MCP server"
   },
   {
+   "why": "new",
    "repo": "viktoriasemaan/data-ai-tutorials",
+   "id": 1027921870,
    "stars": 129,
    "forks": 39,
    "created": "2025-07-28",
    "pushed": "2026-11-20",
    "license": "MIT",
-   "about": "🚀 Advanced Data & AI Engineering Portfolio: Real-world projects and production-ready patterns to level up your AI skills—from building clean data pipelines to d"
+   "archived": false,
+   "about": "🚀 Advanced Data & AI Engineering Portfolio: Real-world projects and production-ready patterns to level up your AI skills—from building clean data pipelines to deploying RAG systems, AI agents, and intelligent dashboards."
   },
   {
+   "why": "new",
    "repo": "Snowflake-Labs/data-eng-bench",
+   "id": 1316544157,
    "stars": 91,
    "forks": 23,
    "created": "2026-07-29",
    "pushed": "2026-11-12",
    "license": "Apache-2.0",
+   "archived": false,
    "about": "Data-engineering benchmark for coding agents (DuckDB + Snowflake dbt tasks)."
   },
   {
+   "why": "new",
    "repo": "akshaysharma1088/dataranger",
+   "id": 1437946749,
    "stars": 73,
    "forks": 32,
    "created": "2026-10-29",
    "pushed": "2026-12-28",
    "license": "MIT",
-   "about": "Open-source AI agent that patrols your data, fixes only what it can prove against the source, and sends the rest to a person with the evidence. Works with Snowf"
+   "archived": false,
+   "about": "Open-source AI agent that patrols your data, fixes only what it can prove against the source, and sends the rest to a person with the evidence. Works with Snowflake, dbt and DuckDB, runs as a GitHub Action, and speaks MCP."
   },
   {
+   "why": "new",
    "repo": "WhoopInc/snowflake-semantic-tools",
+   "id": 1110650103,
    "stars": 63,
    "forks": 1,
    "created": "2025-12-05",
    "pushed": "2026-12-28",
    "license": "Apache-2.0",
+   "archived": false,
    "about": "Declarative semantic layer and Cortex Agent orchestration framework for Snowflake and dbt."
   },
   {
+   "why": "new",
    "repo": "eduardocornelsen/full-funnel-ai-analytics",
+   "id": 1182387862,
    "stars": 26,
    "forks": 8,
    "created": "2026-03-15",
    "pushed": "2026-10-17",
    "license": "MIT",
-   "about": "Full-Funnel AI Marketing Analytics. A modern data stack powered by dbt MetricFlow and MCP. Natural language insights across Google/Meta Ads, CRM, and 5 data war"
+   "archived": false,
+   "about": "Full-Funnel AI Marketing Analytics. A modern data stack powered by dbt MetricFlow and MCP. Natural language insights across Google/Meta Ads, CRM, and 5 data warehouses. Includes XGBoost lead scoring and a $0/mo architecture."
   }
  ],
  "Shift rosters and routes": [
   {
+   "why": "new",
    "repo": "YOMXXX/McOptima",
+   "id": 1411950677,
    "stars": 56,
    "forks": 0,
    "created": "2026-10-09",
    "pushed": "2026-10-09",
    "license": "MIT",
+   "archived": false,
    "about": "麦门最优解引擎 · 用运筹学穷举麦当劳菜单，算出你这张嘴的全局最优解 | Multi-constraint 0/1 knapsack solver on McDonald's official MCP | 2026 麦当劳程序员节参赛作品"
   },
   {
+   "why": "new",
    "repo": "MAL4VRP/maenvs4vrp",
+   "id": 892656976,
    "stars": 38,
    "forks": 5,
    "created": "2024-11-22",
    "pushed": "2026-12-19",
    "license": "MIT",
+   "archived": false,
    "about": "Multi-agent environments library for simulating classic vehicle routing problems."
   }
  ],
  "Project plans and Gantt": [
   {
+   "why": "new",
    "repo": "agentrq/agentrq",
+   "id": 1190390511,
    "stars": 1225,
    "forks": 91,
    "created": "2026-03-24",
    "pushed": "2026-12-29",
    "license": "AGPL-3.0",
-   "about": "AgentRQ - Multi-tenant software factory with builtin project management, intake hooks, scheduled tasks, workflows, self-learning loops, authn, authz and other a"
+   "archived": false,
+   "about": "AgentRQ - Multi-tenant software factory with builtin project management, intake hooks, scheduled tasks, workflows, self-learning loops, authn, authz and other addons that works with your favorite agents like claude code, codex, hermes, antigravity."
   },
   {
+   "why": "new",
    "repo": "markrai/scrumboy",
+   "id": 1188353940,
    "stars": 463,
    "forks": 47,
    "created": "2026-03-22",
    "pushed": "2026-12-27",
    "license": "AGPL-3.0",
-   "about": "Self-hosted project management • Customizable boards • Cross-project workload and flow analytics • Calendar/Agenda • Sticky-note wall • Imports/Backups • Email "
+   "archived": false,
+   "about": "Self-hosted project management • Customizable boards • Cross-project workload and flow analytics • Calendar/Agenda • Sticky-note wall • Imports/Backups • Email notifications • MCP/Agent automation"
   },
   {
+   "why": "new",
    "repo": "kunwarVivek/mcp-github-project-manager",
+   "id": 903027325,
    "stars": 107,
    "forks": 28,
    "created": "2024-12-13",
    "pushed": "2026-12-25",
    "license": "MIT",
-   "about": "MCP server for AI-powered GitHub project management — 20 tools, 169 actions, agent swarm orchestration, GitHub Actions/Releases/Branches, MCP Resources & Prompt"
+   "archived": false,
+   "about": "MCP server for AI-powered GitHub project management — 20 tools, 169 actions, agent swarm orchestration, GitHub Actions/Releases/Branches, MCP Resources & Prompts, PRD-to-issues pipeline"
   },
   {
+   "why": "new",
    "repo": "OthmanAdi/plandeck",
+   "id": 1298249869,
    "stars": 69,
    "forks": 1,
    "created": "2026-07-12",
    "pushed": "2026-12-27",
    "license": "MIT",
-   "about": "The visual Kanban for long-running AI agents. Watch your agent's plan organize itself: dependencies unlock into Ready, the critical path lights up, the one next"
+   "archived": false,
+   "about": "The visual Kanban for long-running AI agents. Watch your agent's plan organize itself: dependencies unlock into Ready, the critical path lights up, the one next move is obvious. Nobody wants to read a markdown plan."
   },
   {
+   "why": "new",
    "repo": "Intersect-Collaborations-LLC/research-workflow-assistant",
+   "id": 1176031426,
    "stars": 29,
    "forks": 7,
    "created": "2026-03-08",
    "pushed": "2026-09-23",
    "license": "MIT",
-   "about": "Open-source AI research assistant for VS Code + GitHub Copilot. Connects to PubMed, OpenAlex, Semantic Scholar, Europe PMC, CrossRef, and Zotero via MCP servers"
+   "archived": false,
+   "about": "Open-source AI research assistant for VS Code + GitHub Copilot. Connects to PubMed, OpenAlex, Semantic Scholar, Europe PMC, CrossRef, and Zotero via MCP servers. Custom agents guide systematic reviews, academic writing, data analysis, and project management — all ICMJE-compliant with full audit trails."
   }
  ],
  "Bookkeeping": [
   {
+   "why": "new",
    "repo": "ThinkWatchProject/ThinkWatch",
+   "id": 1199670940,
    "stars": 764,
    "forks": 23,
    "created": "2026-04-02",
    "pushed": "2026-12-29",
    "license": "NOASSERTION",
-   "about": "Self-hosted AI API and MCP gateway for organizations: SSO and RBAC, per-user identity for MCP tool calls, PII redaction and tool-call guards, rate limits, budge"
+   "archived": false,
+   "about": "Self-hosted AI API and MCP gateway for organizations: SSO and RBAC, per-user identity for MCP tool calls, PII redaction and tool-call guards, rate limits, budgets, cost accounting and audit logs."
   },
   {
+   "why": "new",
    "repo": "Speicherstadt/abgeholt",
+   "id": 1479464065,
    "stars": 36,
    "forks": 13,
    "created": "2026-12-01",
    "pushed": "2026-12-29",
    "license": "AGPL-3.0",
-   "about": "Fetch your invoices from Amazon, eBay, GitHub, Google and other online portals automatically – via API or in a headless browser with your own session – and forw"
+   "archived": false,
+   "about": "Fetch your invoices from Amazon, eBay, GitHub, Google and other online portals automatically – via API or in a headless browser with your own session – and forward them by webhook to your bookkeeping or document archive. Self-hosted, open source, no subscription. New recipes are written by your AI agent via MCP. A GetMyInvoices alternative."
   }
  ],
  "Taxes": [
   {
+   "why": "new",
    "repo": "lidge-jun/agbrowse",
+   "id": 1175453955,
    "stars": 237,
    "forks": 32,
    "created": "2026-03-07",
    "pushed": "2026-10-16",
    "license": "MIT",
+   "archived": false,
    "about": "Ultimate browser automation toolkit for AI agents. Zero MCP token tax, JS evaluate, vision-click with DPR correction."
   },
   {
+   "why": "new",
    "repo": "Kamra-PMS/kamra-pms",
+   "id": 1289281455,
    "stars": 184,
    "forks": 125,
    "created": "2026-07-04",
    "pushed": "2026-12-29",
    "license": "Apache-2.0",
-   "about": "Free, open-source hotel PMS: no licence fee, no per-room pricing, you own the data. Front desk, booking engine, folios & tax, POS, housekeeping, banquets for ho"
+   "archived": false,
+   "about": "Free, open-source hotel PMS: no licence fee, no per-room pricing, you own the data. Front desk, booking engine, folios & tax, POS, housekeeping, banquets for hotels, resorts and villas. Agentic AI-ready: governed MCP so Claude or ChatGPT can run the desk. Apache-2.0, built on Frappe."
   },
   {
+   "why": "new",
    "repo": "norman-finance/norman-mcp-server",
+   "id": 967639407,
    "stars": 68,
    "forks": 14,
    "created": "2025-04-16",
    "pushed": "2026-12-28",
    "license": "MIT",
-   "about": "Official Norman Finance MCP server for ChatGPT, Claude and other assistants. Invoices, receipts, bookkeeping and taxes in Germany (DATEV, ELSTER), Poland (KSeF,"
+   "archived": false,
+   "about": "Official Norman Finance MCP server for ChatGPT, Claude and other assistants. Invoices, receipts, bookkeeping and taxes in Germany (DATEV, ELSTER), Poland (KSeF, JPK), Austria, Czechia and the Netherlands. Invoices and books in Switzerland."
   },
   {
+   "why": "new",
    "repo": "openlup/openlup",
+   "id": 1376035358,
    "stars": 27,
    "forks": 2,
    "created": "2026-09-18",
    "pushed": "2026-12-29",
    "license": "Apache-2.0",
+   "archived": false,
    "about": "The commerce engine agents build on: checkout, subscriptions, renewals, payments and tax built in, so your agents can't break the money."
   },
   {
+   "why": "new",
    "repo": "ryanduguid/australian-accounting",
+   "id": 1341781147,
    "stars": 27,
    "forks": 0,
    "created": "2026-08-21",
    "pushed": "2026-12-29",
    "license": "AGPL-3.0",
-   "about": "Australian tax, BAS, Division 7A and Payday Super engines with 181 worksheets and 83 rate records. Run the native Rust MCP server locally or try the hosted conn"
+   "archived": false,
+   "about": "Australian tax, BAS, Division 7A and Payday Super engines with 181 worksheets and 83 rate records. Run the native Rust MCP server locally or try the hosted connector. Synthetic data only."
   },
   {
+   "why": "new",
    "repo": "gsaccardi/dichiarino-mcp",
+   "id": 1200533492,
    "stars": 25,
    "forks": 3,
    "created": "2026-04-03",
    "pushed": "2026-09-01",
    "license": "NOASSERTION",
-   "about": "An MCP (Model Context Protocol) server that acts as an intelligent assistant for compiling the Italian Modello 730 Precompilato - the pre-filled annual income t"
+   "archived": false,
+   "about": "An MCP (Model Context Protocol) server that acts as an intelligent assistant for compiling the Italian Modello 730 Precompilato - the pre-filled annual income tax return."
   }
  ],
  "Contracts and legal review": [
   {
+   "why": "new",
    "repo": "worldwidelaw/legal-sources",
+   "id": 1178356315,
    "stars": 500,
    "forks": 103,
    "created": "2026-03-11",
    "pushed": "2026-12-29",
    "license": "AGPL-3.0",
-   "about": "Open-source collection scripts for open legal data from 110+ countries maintained by the Legal Data Hunter agent. Request your government's data source or contr"
+   "archived": false,
+   "about": "Open-source collection scripts for open legal data from 110+ countries maintained by the Legal Data Hunter agent. Request your government's data source or contribute a script."
   },
   {
+   "why": "new",
    "repo": "MiaoQichuan/new-litigation-visualization",
+   "id": 1294942686,
    "stars": 212,
    "forks": 26,
    "created": "2026-07-09",
    "pushed": "2026-12-23",
    "license": "AGPL-3.0",
-   "about": "把法律画出来 · Make the Law Visible —— 给法律人的诉讼可视化工具集，八个模块：重画、时间轴、关系图、大事记、对抗图、图表、课件、案件看板。照录原文、每项可追溯、脚本算图、不联网。Litigation visualization skills for lawyers · Claude Code "
+   "archived": false,
+   "about": "把法律画出来 · Make the Law Visible —— 给法律人的诉讼可视化工具集，八个模块：重画、时间轴、关系图、大事记、对抗图、图表、课件、案件看板。照录原文、每项可追溯、脚本算图、不联网。Litigation visualization skills for lawyers · Claude Code / DeepSeek Harness"
   },
   {
+   "why": "new",
    "repo": "apiotrowski-afk/commercial-legal-pl",
+   "id": 1250569639,
    "stars": 208,
    "forks": 24,
    "created": "2026-05-26",
    "pushed": "2026-12-24",
    "license": "Apache-2.0",
+   "archived": false,
    "about": "Polish Commercial Legal — Claude skill do redakcji i analizy umów według prawa polskiego. B2B IT, ugody, prawo cywilne. Apache 2.0."
   },
   {
+   "why": "new",
    "repo": "ahacker-1/cre-agent-skills",
+   "id": 1196756529,
    "stars": 169,
    "forks": 38,
    "created": "2026-03-31",
    "pushed": "2026-12-24",
    "license": "Apache-2.0",
-   "about": "Commercial real estate AI agent skills for CRE underwriting, due diligence, financing, leasing, brokerage, legal and closing workflows. Plain files for Claude C"
+   "archived": false,
+   "about": "Commercial real estate AI agent skills for CRE underwriting, due diligence, financing, leasing, brokerage, legal and closing workflows. Plain files for Claude Code, Codex, Grok, Gemini, ChatGPT and other AI tools."
   },
   {
+   "why": "new",
    "repo": "zoharbabin/due-diligence-agents",
+   "id": 1164226057,
    "stars": 152,
    "forks": 36,
    "created": "2026-02-22",
    "pushed": "2026-12-25",
    "license": "Apache-2.0",
-   "about": "Legal flags a risk. Finance flags another. We connect and cite. Open-source forensic M&A due diligence: 13 AI agents read your data room across 9 domains (Legal"
+   "archived": false,
+   "about": "Legal flags a risk. Finance flags another. We connect and cite. Open-source forensic M&A due diligence: 13 AI agents read your data room across 9 domains (Legal, Finance, Commercial, Tech, Cyber, HR, Tax, Regulatory, ESG), cross-reference findings no single reviewer connects, and trace every one to an exact page & quote."
   },
   {
+   "why": "new",
    "repo": "AlphaMao1/AlphaMao_Skills",
+   "id": 1140363130,
    "stars": 140,
    "forks": 33,
    "created": "2026-01-23",
    "pushed": "2026-12-22",
    "license": "MIT",
+   "archived": false,
    "about": "Ready-to-use AI agent skills for formal contract review, creator tracking, structured thinking, multi-week learning, UI showreels, and everyday workflows."
   },
   {
+   "why": "new",
    "repo": "akunikkola/claude-for-legal-finland",
+   "id": 1251127841,
    "stars": 127,
    "forks": 12,
    "created": "2026-05-27",
    "pushed": "2026-10-11",
    "license": "MIT",
+   "archived": false,
    "about": "Avoimen lähdekoodin Claude-skillit ja -plugarit suomalaiseen juridiseen työhön — Finnish legal skills & plugins for Claude (Finlex, oik.ai, KKO/KHO)"
   },
   {
+   "why": "new",
    "repo": "vikashjeyaraman/opencouncil-contract-inspector",
+   "id": 1283345737,
    "stars": 125,
    "forks": 1,
    "created": "2026-06-28",
    "pushed": "2026-12-29",
    "license": null,
+   "archived": false,
    "about": "Proven 2026 Multi-Agent AI Review System – Verdict-Driven Quality Control"
   }
  ],
  "RFPs and proposals": [],
  "CRM and sales": [
   {
+   "why": "new",
    "repo": "melgarafael/DeskcommCRM",
+   "id": 1223939135,
    "stars": 5861,
-   "forks": 1831,
+   "forks": 1832,
    "created": "2026-04-28",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by"
+   "archived": false,
+   "about": "Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD."
   },
   {
+   "why": "new",
    "repo": "frappe/crm",
+   "id": 668199241,
    "stars": 4192,
-   "forks": 1707,
+   "forks": 1706,
    "created": "2023-07-19",
    "pushed": "2026-12-29",
    "license": "AGPL-3.0",
+   "archived": false,
    "about": "Fully featured, open source CRM"
   },
   {
+   "why": "new",
    "repo": "w8123/EnterpriseAgentFramework",
-   "stars": 1153,
+   "id": 1199090310,
+   "stars": 1154,
    "forks": 106,
    "created": "2026-04-02",
    "pushed": "2026-12-28",
    "license": "NOASSERTION",
-   "about": "ReachAI · 面向企业（ERP/CRM/OA等业务系统）的开源智能体开发底座。提供六语言 SDK 与前端页面操控组件，让 AI 按员工权限查数据、操作页面、办业务，支持 Workflow 编排、流程进化、写操作审批与运营监管。Self-hosted enterprise AI agent platform for"
+   "archived": false,
+   "about": "ReachAI · 面向企业（ERP/CRM/OA等业务系统）的开源智能体开发底座。提供六语言 SDK 与前端页面操控组件，让 AI 按员工权限查数据、操作页面、办业务，支持 Workflow 编排、流程进化、写操作审批与运营监管。Self-hosted enterprise AI agent platform for existing apps (Java / Spring Boot / MCP)."
   },
   {
+   "why": "new",
    "repo": "matheusmongarde/zapflow",
+   "id": 1480095863,
    "stars": 956,
    "forks": 277,
    "created": "2026-12-02",
    "pushed": "2026-12-17",
    "license": "MIT",
+   "archived": false,
    "about": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS."
   },
   {
+   "why": "new",
    "repo": "sneg55/warpdrive",
+   "id": 1297733801,
    "stars": 887,
    "forks": 22,
    "created": "2026-07-11",
    "pushed": "2026-12-29",
    "license": "MIT",
+   "archived": false,
    "about": "Open-source alternative to Pipedrive, self-hosted business-development CRM"
   },
   {
+   "why": "new",
    "repo": "Shudesu/line-harness-oss",
+   "id": 1189103321,
    "stars": 631,
-   "forks": 410,
+   "forks": 411,
    "created": "2026-03-23",
    "pushed": "2026-12-29",
    "license": "MIT",
+   "archived": false,
    "about": "L Harness — self-hosted LINE Official Account CRM: step messaging, broadcasts, forms and reservations, with MCP and TypeScript SDK. By Shudesu (野田修一)."
   },
   {
+   "why": "new",
    "repo": "babyvibe/deplao-builder",
+   "id": 1194193693,
    "stars": 305,
    "forks": 168,
    "created": "2026-03-28",
    "pushed": "2026-12-24",
    "license": "NOASSERTION",
-   "about": "App Desktop integration Zalo personal, Facebook Page, Messenger, Whatsapp, Instagram, Telegram personal & Telegram bot for Multi-Account management, CRM, Market"
+   "archived": false,
+   "about": "App Desktop integration Zalo personal, Facebook Page, Messenger, Whatsapp, Instagram, Telegram personal & Telegram bot for Multi-Account management, CRM, Marketing, Workflow and AI Agent (MCP). Built of zca-js, fbchat-v2, mautrix, telegram."
   },
   {
+   "why": "new",
    "repo": "backtrue/thinkwithblack-skill",
+   "id": 1412032836,
    "stars": 290,
    "forks": 30,
    "created": "2026-10-09",
    "pushed": "2026-12-21",
    "license": "MIT",
+   "archived": false,
    "about": "365 free AI marketing skills (zh-TW/en) for ChatGPT, Claude, Gemini, Claude Code & Cursor — copywriting, ads budget, margin, CRM, email. 365 個免費 AI 行銷 Skills"
   }
  ],
  "Email": [
   {
+   "why": "new",
    "repo": "postalsys/emailengine",
+   "id": 243816294,
    "stars": 2264,
    "forks": 229,
    "created": "2020-02-28",
    "pushed": "2026-12-29",
    "license": "NOASSERTION",
+   "archived": false,
    "about": "Self-hosted API for the email, calendars and contacts in Gmail, Microsoft 365 and IMAP accounts"
   },
   {
+   "why": "new",
    "repo": "mikehasa/golive-skill",
+   "id": 1383518430,
    "stars": 1724,
    "forks": 100,
    "created": "2026-09-23",
    "pushed": "2026-10-11",
    "license": "MIT",
-   "about": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detec"
+   "archived": false,
+   "about": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, backend or telemetry."
   },
   {
+   "why": "new",
    "repo": "a-bonus/google-docs-mcp",
+   "id": 966161944,
    "stars": 697,
    "forks": 231,
    "created": "2025-04-14",
    "pushed": "2026-11-17",
    "license": "MIT",
-   "about": "The Ultimate Google Docs, Sheets, Drive, Gmail, & Google Calendar MCP Server. This MCP (primarily for use in Claude Desktop) gains full access to your google su"
+   "archived": false,
+   "about": "The Ultimate Google Docs, Sheets, Drive, Gmail, & Google Calendar MCP Server. This MCP (primarily for use in Claude Desktop) gains full access to your google suite and lets claude do its thing."
   },
   {
+   "why": "new",
    "repo": "chekusu/mails",
+   "id": 1184444095,
    "stars": 373,
    "forks": 28,
    "created": "2026-03-17",
    "pushed": "2026-12-23",
    "license": null,
+   "archived": false,
    "about": "email for agents. Built for AI agents that need to send, receive, and understand emails programmatically"
   },
   {
+   "why": "new",
    "repo": "remorses/zele",
+   "id": 1147418915,
    "stars": 327,
    "forks": 21,
    "created": "2026-02-01",
    "pushed": "2026-12-07",
    "license": null,
+   "archived": false,
    "about": "Email & Calendar CLI. Gmail, Outlook, iCloud, IMAP/SMTP and Google Calendar from your terminal. For humans & agents"
   },
   {
+   "why": "new",
    "repo": "truespar/sentio",
+   "id": 1344239263,
    "stars": 296,
    "forks": 29,
    "created": "2026-08-23",
    "pushed": "2026-12-01",
    "license": "NOASSERTION",
-   "about": "Email inbox API for AI agents. Give every agent its own real email address, receive mail as structured webhooks, and reply in-thread over REST. A complete multi"
+   "archived": false,
+   "about": "Email inbox API for AI agents. Give every agent its own real email address, receive mail as structured webhooks, and reply in-thread over REST. A complete multi-tenant mail server in Rust: inbound and outbound, DKIM/SPF/DMARC/ARC, MTA-STS, DANE, three-tier anti-spam."
   },
   {
+   "why": "new",
    "repo": "brekkylab/backlot",
-   "stars": 237,
+   "id": 1287077005,
+   "stars": 238,
    "forks": 184,
    "created": "2026-07-02",
    "pushed": "2026-12-29",
    "license": "Apache-2.0",
-   "about": "A local emulator for enterprise SaaS APIs — Slack, Gmail, Google Drive, GitHub, Jira, Notion, S3 and more — with the real response shapes, pagination, auth and "
+   "archived": false,
+   "about": "A local emulator for enterprise SaaS APIs — Slack, Gmail, Google Drive, GitHub, Jira, Notion, S3 and more — with the real response shapes, pagination, auth and per-document ACLs, over a corpus you supply."
   },
   {
+   "why": "new",
    "repo": "aaronsb/google-workspace-mcp",
+   "id": 922830617,
    "stars": 225,
    "forks": 66,
    "created": "2025-01-27",
    "pushed": "2026-12-11",
    "license": "Apache-2.0",
-   "about": "A Model Context Protocol (MCP) server that provides authenticated access to Google Workspace APIs, offering integrated Authentication, Gmail, Calendar, and Driv"
+   "archived": false,
+   "about": "A Model Context Protocol (MCP) server that provides authenticated access to Google Workspace APIs, offering integrated Authentication, Gmail, Calendar, and Drive functionality"
   }
  ],
  "Phone and voice agent testing": [
   {
+   "why": "new",
    "repo": "PatterAI/Patter",
+   "id": 1203697439,
    "stars": 1105,
    "forks": 134,
    "created": "2026-04-07",
    "pushed": "2026-11-04",
    "license": "MIT",
-   "about": "Open-source voice-AI SDK. The Vapi/Retell alternative for builders who want to own the stack. Give your AI agent a phone number in 4 lines — Python and TypeScri"
+   "archived": false,
+   "about": "Open-source voice-AI SDK. The Vapi/Retell alternative for builders who want to own the stack. Give your AI agent a phone number in 4 lines — Python and TypeScript, MIT licensed, Twilio, Telnyx, and Plivo."
   },
   {
+   "why": "new",
    "repo": "mutonby/agentring",
+   "id": 1431238440,
    "stars": 617,
    "forks": 108,
    "created": "2026-10-23",
    "pushed": "2026-12-27",
    "license": "Apache-2.0",
-   "about": "Let your AI agents call your phone over VoIP, and call them back. Your phone rings like a real call, even locked; a voice AI talks it through and returns the tr"
+   "archived": false,
+   "about": "Let your AI agents call your phone over VoIP, and call them back. Your phone rings like a real call, even locked; a voice AI talks it through and returns the transcript. Self-hosted, open source, no phone numbers or Twilio."
   },
   {
+   "why": "new",
    "repo": "allgpt-co/QuickVoice",
+   "id": 1189694983,
    "stars": 496,
    "forks": 542,
    "created": "2026-03-23",
    "pushed": "2026-11-02",
    "license": "MIT",
+   "archived": false,
    "about": "Open-source, self-hostable platform for building and operating AI phone agents."
   },
   {
+   "why": "new",
    "repo": "slive777/OpenAver",
+   "id": 1134428804,
    "stars": 416,
    "forks": 37,
    "created": "2026-01-14",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "Browse your JAV collection as a cover wall, on desktop, phone, or in a VR headset. Free, open-source, no Docker. Scrapes metadata from 8 built-in sources (30+ v"
+   "archived": false,
+   "about": "Browse your JAV collection as a cover wall, on desktop, phone, or in a VR headset. Free, open-source, no Docker. Scrapes metadata from 8 built-in sources (30+ via Metatube), reads your existing NFO + covers, and works with Jellyfin, Emby & Kodi. REST API for AI agents."
   },
   {
+   "why": "new",
    "repo": "dzianisv/opencode-mobile",
+   "id": 1241773613,
    "stars": 396,
    "forks": 102,
    "created": "2026-05-17",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "OpenCode Mobile — open-source Android client for the OpenCode AI coding agent. Run AI coding sessions from your phone against your self-hosted server over Tails"
+   "archived": false,
+   "about": "OpenCode Mobile — open-source Android client for the OpenCode AI coding agent. Run AI coding sessions from your phone against your self-hosted server over Tailscale. Available on F-Droid."
   },
   {
+   "why": "new",
    "repo": "kaelorlabs/smitline",
+   "id": 1398796131,
    "stars": 347,
    "forks": 45,
    "created": "2026-09-30",
    "pushed": "2026-12-28",
    "license": "Apache-2.0",
-   "about": "Make phone calls and join Zoom, Microsoft Teams and Google Meet meetings from any AI agent. Open source and self-hosted, or use the hosted version (beta) at www"
+   "archived": false,
+   "about": "Make phone calls and join Zoom, Microsoft Teams and Google Meet meetings from any AI agent. Open source and self-hosted, or use the hosted version (beta) at www.smitline.com"
   },
   {
+   "why": "new",
    "repo": "joungminsung/OpenPhoneUse",
-   "stars": 317,
-   "forks": 118,
+   "id": 1447993392,
+   "stars": 319,
+   "forks": 119,
    "created": "2026-11-06",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "Open-source AI phone agent for Android: it reads the screen, taps, types and switches apps for you. Works with ChatGPT, Claude, Gemini, Grok and OpenAI-compatib"
+   "archived": false,
+   "about": "Open-source AI phone agent for Android: it reads the screen, taps, types and switches apps for you. Works with ChatGPT, Claude, Gemini, Grok and OpenAI-compatible servers. No PC, root or ADB."
   },
   {
+   "why": "new",
    "repo": "veegres/ivory",
+   "id": 404053518,
    "stars": 286,
    "forks": 26,
    "created": "2021-09-07",
    "pushed": "2026-12-24",
    "license": "GPL-3.0",
-   "about": "Ivory is home for your database clusters — deploy, watch and fix them from one place, be it your browser, your phone or your AI agent. Open source, self-hosted,"
+   "archived": false,
+   "about": "Ivory is home for your database clusters — deploy, watch and fix them from one place, be it your browser, your phone or your AI agent. Open source, self-hosted, one Docker container and nothing to install on your hosts."
   }
  ],
  "Compliance evidence": [
   {
+   "why": "new",
    "repo": "CyberStrategyInstitute/ai-safe2-framework",
+   "id": 1115410101,
    "stars": 159,
    "forks": 24,
    "created": "2025-12-12",
    "pushed": "2026-12-29",
    "license": "NOASSERTION",
-   "about": "Governance, risk, compliance and security for agentic AI, non-human identities and swarms. A Rosetta Stone connecting threats, standards, controls and evidence,"
+   "archived": false,
+   "about": "Governance, risk, compliance and security for agentic AI, non-human identities and swarms. A Rosetta Stone connecting threats, standards, controls and evidence, with AISM maturity assessment, NEXUS runtime governance and tools to build, assess and defend AI systems."
   },
   {
+   "why": "new",
    "repo": "deveshsy/Cognihelm",
+   "id": 1264963292,
    "stars": 57,
    "forks": 0,
    "created": "2026-06-10",
    "pushed": "2026-12-08",
    "license": null,
+   "archived": false,
    "about": "An open-source, append-only middleware ledger for human-in-the-loop (HITL) AI agent compliance and EU AI Act auditing."
   },
   {
+   "why": "new",
    "repo": "narender-rk10/ArchFlow",
-   "stars": 25,
+   "id": 1402888094,
+   "stars": 26,
    "forks": 6,
    "created": "2026-10-03",
    "pushed": "2026-12-28",
    "license": "NOASSERTION",
-   "about": "Open-source, self-hosted AI system architect. Turn requirements into a live architecture your team and AI agents edit together: HLD, LLD, ADRs, health and compl"
+   "archived": false,
+   "about": "Open-source, self-hosted AI system architect. Turn requirements into a live architecture your team and AI agents edit together: HLD, LLD, ADRs, health and compliance checks, Terraform and Kubernetes, and OpenSpec changes for coding agents over MCP"
   }
  ],
  "Construction estimating": [
   {
+   "why": "new",
    "repo": "KamaiEnterprises/aec-geometric-bench",
+   "id": 1351380939,
    "stars": 65,
    "forks": 4,
    "created": "2026-08-30",
    "pushed": "2026-12-23",
    "license": "NOASSERTION",
-   "about": "AEC-Geometric-Bench: geometric and symbolic data extraction from PDF construction drawings. 312 sheets scored, 15 released with ground truth and a runnable scor"
+   "archived": false,
+   "about": "AEC-Geometric-Bench: geometric and symbolic data extraction from PDF construction drawings. 312 sheets scored, 15 released with ground truth and a runnable scorer."
   },
   {
+   "why": "new",
    "repo": "hamzaabduljabbar/autoConst-drawing-takeoff-claude",
+   "id": 1286979404,
    "stars": 43,
    "forks": 9,
    "created": "2026-07-02",
    "pushed": "2026-12-25",
    "license": "NOASSERTION",
-   "about": "Index construction PDF drawing sets into a queryable database. Counts, dimensions, confidence scores, and sanity checks from the PDF vector layer. Claude Code s"
+   "archived": false,
+   "about": "Index construction PDF drawing sets into a queryable database. Counts, dimensions, confidence scores, and sanity checks from the PDF vector layer. Claude Code skill + CLI."
   },
   {
+   "why": "new",
    "repo": "ajflow/pdf2takeoff",
+   "id": 1421442875,
    "stars": 28,
    "forks": 11,
    "created": "2026-10-15",
    "pushed": "2026-10-29",
    "license": "Apache-2.0",
-   "about": "Free, open-source construction takeoff software in your browser. Quantity takeoff from PDF drawings, scans and DXF files: set the scale, measure lengths and are"
+   "archived": false,
+   "about": "Free, open-source construction takeoff software in your browser. Quantity takeoff from PDF drawings, scans and DXF files: set the scale, measure lengths and areas, auto-count symbols, export to Excel, save markups that open in Bluebeam. Drawings never upload. CLI and MCP server for AI agents."
   },
   {
+   "why": "new",
    "repo": "hamzaabduljabbar/claude-construction-takeoff-skill",
+   "id": 1259117904,
    "stars": 27,
    "forks": 4,
    "created": "2026-06-04",
    "pushed": "2026-12-25",
    "license": "NOASSERTION",
-   "about": "Claude skill for construction quantity takeoffs. Counts elements, calculates concrete/formwork/reinforcement quantities, marks up drawings for audit, and export"
+   "archived": false,
+   "about": "Claude skill for construction quantity takeoffs. Counts elements, calculates concrete/formwork/reinforcement quantities, marks up drawings for audit, and exports to Excel. Requires construction-drawing-analyzer to run first."
   },
   {
+   "why": "new",
    "repo": "goodmorningcoffee/BlueprintParser_OS",
+   "id": 1206374742,
    "stars": 25,
    "forks": 4,
    "created": "2026-04-09",
    "pushed": "2026-11-06",
    "license": "NOASSERTION",
-   "about": "AI-powered Blueprint tool: ai quantity takeoffs, export tables/schedules to CSV, chat with your blueprints, and more. AWS web-app with blueprint PDF parsing eng"
+   "archived": false,
+   "about": "AI-powered Blueprint tool: ai quantity takeoffs, export tables/schedules to CSV, chat with your blueprints, and more. AWS web-app with blueprint PDF parsing engine, YOLO models trained on construction blueprints, OCR and search, upload blueprints any size and use the context-engine to make blueprints digestible via LLMs."
   }
  ],
  "Simulation": [
   {
+   "why": "new",
    "repo": "arwidcool/BetterSPICE",
+   "id": 1449394872,
    "stars": 908,
    "forks": 77,
    "created": "2026-11-07",
    "pushed": "2026-12-24",
    "license": "NOASSERTION",
-   "about": "Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and th"
+   "archived": false,
+   "about": "Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice import, MCP server for AI agents."
   },
   {
+   "why": "new",
    "repo": "Tencent/wave-mcp",
+   "id": 1313770200,
    "stars": 320,
    "forks": 43,
    "created": "2026-07-27",
    "pushed": "2026-11-20",
    "license": "NOASSERTION",
-   "about": "Open-source, license-free MCP server for RTL waveform debug: reads FST waveforms (VCD/FSDB auto-convert) plus a SystemVerilog netlist, with 34 tools covering dr"
+   "archived": false,
+   "about": "Open-source, license-free MCP server for RTL waveform debug: reads FST waveforms (VCD/FSDB auto-convert) plus a SystemVerilog netlist, with 34 tools covering driver analysis, value/X tracing, pass-fail waveform diff, a browser wave viewer the agent drives, and pre-simulation static analysis."
   },
   {
+   "why": "new",
    "repo": "Zhangweihui666/silver-tourism-digital-twin",
+   "id": 1394628211,
    "stars": 171,
    "forks": 1,
    "created": "2026-09-29",
    "pushed": "2026-09-29",
    "license": "MIT",
+   "archived": false,
    "about": "Semantic digital twin and 500-agent simulation laboratory for age-friendly research in historic districts."
   },
   {
+   "why": "new",
    "repo": "wendylabsinc/WendyOS",
+   "id": 960357174,
    "stars": 106,
    "forks": 10,
    "created": "2025-04-04",
-   "pushed": "2026-12-28",
+   "pushed": "2026-12-29",
    "license": "Apache-2.0",
+   "archived": false,
    "about": "Build, deploy, and debug robot apps with your coding agent. Supports Jetson, Raspberry Pi, Linux, and simulation."
   },
   {
+   "why": "new",
    "repo": "Tundracally/BeamWeft",
+   "id": 1209661014,
    "stars": 101,
    "forks": 7,
    "created": "2026-04-13",
    "pushed": "2026-12-29",
    "license": "Apache-2.0",
-   "about": "Open-source (Apache-2.0) deterministic laser & optical system simulation workbench (64 physics solvers, Free Optical Bench, SystemChain) & AI Agent physics engi"
+   "archived": false,
+   "about": "Open-source (Apache-2.0) deterministic laser & optical system simulation workbench (64 physics solvers, Free Optical Bench, SystemChain) & AI Agent physics engine"
   },
   {
+   "why": "new",
    "repo": "ChrisVip001/Jeeves",
+   "id": 1378584814,
    "stars": 96,
    "forks": 1,
    "created": "2026-09-20",
    "pushed": "2026-12-27",
    "license": "MIT",
-   "about": "A Rust agent engine with a local coding workspace. General for projects, Personal for reminders, Robot-use simulation — one kernel for approvals, receipts and v"
+   "archived": false,
+   "about": "A Rust agent engine with a local coding workspace. General for projects, Personal for reminders, Robot-use simulation — one kernel for approvals, receipts and verification."
   },
   {
+   "why": "new",
    "repo": "atomantic/PortOS",
+   "id": 1126114115,
    "stars": 80,
    "forks": 44,
    "created": "2026-01-01",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "Self-hosted, Self-Improving, Federated Everything App — dev management, agent orchestration, persistent mind, digital twin, second brain, and creative pipeline "
+   "archived": false,
+   "about": "Self-hosted, Self-Improving, Federated Everything App — dev management, agent orchestration, persistent mind, digital twin, second brain, and creative pipeline from a single dashboard over Tailscale to port the user into the OS"
   },
   {
+   "why": "new",
    "repo": "varsity-tech-product/quandora-plugins",
+   "id": 1248888404,
    "stars": 78,
    "forks": 17,
    "created": "2026-05-25",
    "pushed": "2026-12-24",
    "license": "Apache-2.0",
-   "about": "Quandora plugin for AI agents: research global asset Factors, Strategies and Portfolios, run backtests, manage Simulations and analyze Live trading over MCP. Wo"
+   "archived": false,
+   "about": "Quandora plugin for AI agents: research global asset Factors, Strategies and Portfolios, run backtests, manage Simulations and analyze Live trading over MCP. Works with Codex, Claude, Antigravity, Grok Bot and more."
   }
  ],
  "Print and packaging": [
   {
+   "why": "new",
+   "repo": "zachshallbetter/adobe-mcp",
+   "id": 1027105458,
+   "stars": 72,
+   "forks": 13,
+   "created": "2025-07-27",
+   "pushed": "2026-12-28",
+   "license": "MIT",
+   "archived": false,
+   "about": "Local MCP servers for Adobe InDesign, Illustrator, Photoshop, After Effects and Premiere Pro: 1,198 tools for AI assistants. Part of Creative MCP."
+  },
+  {
+   "why": "new",
+   "repo": "imgly/codesign",
+   "id": 1307596463,
+   "stars": 51,
+   "forks": 3,
+   "created": "2026-07-21",
+   "pushed": "2026-12-26",
+   "license": "MIT",
+   "archived": false,
+   "about": "CoDesign gives AI agents like Claude Code, Codex and PI a real design engine for genuine, editable designs, not flat images. Bring in what you have: InDesign, Photoshop, PowerPoint and PDF files stay editable. Exports print PDFs (CMYK, bleed) and videos. Every design opens in a built-in editor for manual fixes. Runs on your machine, no account."
+  },
+  {
+   "why": "new",
    "repo": "Loann110/blum_studio",
+   "id": 1470266245,
    "stars": 38,
    "forks": 3,
    "created": "2026-11-24",
    "pushed": "2026-12-24",
    "license": "AGPL-3.0",
-   "about": "Open-source MCP server that turns AI agents into graphic designers. Create, edit, preview, validate, and export professional 2D designs with 22 MCP tools, a vis"
+   "archived": false,
+   "about": "Open-source MCP server that turns AI agents into graphic designers. Create, edit, preview, validate, and export professional 2D designs with 22 MCP tools, a visual editor, an SVG workshop, and print-ready PDF support. Compatible with Claude, Codex, Cursor, and other MCP clients."
   }
  ],
  "Genealogy": [
   {
+   "why": "new",
    "repo": "Serg-Norseman/GEDKeeper",
+   "id": 36861480,
    "stars": 228,
    "forks": 49,
    "created": "2015-06-04",
    "pushed": "2026-12-28",
    "license": "GPL-3.0",
+   "archived": false,
    "about": "GEDKeeper - program for work with personal genealogical database"
   },
   {
+   "why": "new",
    "repo": "starl3xx/ethical-genealogy-agent-kit",
+   "id": 1514568548,
    "stars": 59,
    "forks": 5,
    "created": "2026-12-28",
    "pushed": "2026-12-29",
    "license": "MIT",
-   "about": "Plugin for Claude Code, Codex, Gemini, Hermes and Grok Bot, and open-source kit for ethical AI genealogy research: a human desk with ready searches for 63 archi"
+   "archived": false,
+   "about": "Plugin for Claude Code, Codex, Gemini, Hermes and Grok Bot, and open-source kit for ethical AI genealogy research: a human desk with ready searches for 63 archives, a register of who may search 200+ archives, checks for family tree files and outside skills, handwriting review, a multi-agent coordinator, privacy for living people, and family charts"
   },
   {
+   "why": "new",
    "repo": "igormel81/genealogy-mcp",
+   "id": 1415208589,
    "stars": 32,
    "forks": 7,
    "created": "2026-10-12",
    "pushed": "2026-12-08",
    "license": "MIT",
-   "about": "MCP family history toolkit: 171 archives & databases, 31 tools; historical archive lookup, names, calendars, DNA kinship, event citations and research policies;"
+   "archived": false,
+   "about": "MCP family history toolkit: 171 archives & databases, 31 tools; historical archive lookup, names, calendars, DNA kinship, event citations and research policies; GEDCOM audit & in-place editing with previews/backups; gene-archive integration with validated edits, git commits and site rebuilds. Gallica book/page API support."
   }
  ],
  "Browser control": [
   {
+   "why": "new",
    "repo": "QwenLM/qwen-code",
-   "stars": 31666,
+   "id": 1008713177,
+   "stars": 31667,
    "forks": 3688,
    "created": "2025-06-26",
    "pushed": "2026-12-29",
    "license": "Apache-2.0",
+   "archived": false,
    "about": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK."
   },
   {
+   "why": "new",
+   "repo": "pascalorg/editor",
+   "id": 1077819522,
+   "stars": 27064,
+   "forks": 3393,
+   "created": "2025-10-16",
+   "pushed": "2026-12-28",
+   "license": "MIT",
+   "archived": false,
+   "about": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI."
+  },
+  {
+   "why": "new",
    "repo": "CodebuffAI/freebuff",
-   "stars": 15234,
-   "forks": 1678,
+   "id": 826515105,
+   "stars": 15235,
+   "forks": 1680,
    "created": "2024-07-09",
    "pushed": "2026-12-29",
    "license": "Apache-2.0",
+   "archived": false,
    "about": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers."
   },
   {
+   "why": "new",
    "repo": "NVIDIA/NOCA",
-   "stars": 14174,
-   "forks": 1276,
+   "id": 1308157901,
+   "stars": 14200,
+   "forks": 1279,
    "created": "2026-07-21",
    "pushed": "2026-12-29",
    "license": "Apache-2.0",
+   "archived": false,
    "about": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
   },
   {
+   "why": "new",
    "repo": "seleniumbase/SeleniumBase",
-   "stars": 13354,
+   "id": 17420614,
+   "stars": 13355,
    "forks": 1618,
    "created": "2014-03-04",
    "pushed": "2026-12-24",
    "license": "MIT",
-   "about": "APIs for browser automation, E2E testing, and evading bot-detection. Includes CDP Mode: Stealthy config for chromium-based browsers that passes every bot-detect"
+   "archived": false,
+   "about": "APIs for browser automation, E2E testing, and evading bot-detection. Includes CDP Mode: Stealthy config for chromium-based browsers that passes every bot-detection test."
   },
   {
+   "why": "new",
    "repo": "jo-inc/camofox-browser",
+   "id": 1142274728,
    "stars": 12894,
    "forks": 1319,
    "created": "2026-01-26",
    "pushed": "2026-12-29",
    "license": "MIT",
+   "archived": false,
    "about": "Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement."
   },
   {
+   "why": "new",
    "repo": "Tencent/BrowserSkill",
-   "stars": 11272,
+   "id": 1276665883,
+   "stars": 11274,
    "forks": 851,
    "created": "2026-06-22",
    "pushed": "2026-12-29",
    "license": "MIT",
+   "archived": false,
    "about": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent."
   },
   {
+   "why": "new",
    "repo": "steel-dev/steel-browser",
+   "id": 882026761,
    "stars": 8161,
    "forks": 1044,
    "created": "2024-11-01",
    "pushed": "2026-12-22",
    "license": "Apache-2.0",
-   "about": "🔥 Open Source Browser API for AI Agents & Apps. Steel Browser is a batteries-included browser sandbox that lets you automate the web without worrying about infr"
-  },
-  {
-   "repo": "browser-act/skills",
-   "stars": 6509,
-   "forks": 366,
-   "created": "2026-02-06",
-   "pushed": "2026-11-04",
-   "license": "MIT",
-   "about": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, indepen"
+   "archived": false,
+   "about": "🔥 Open Source Browser API for AI Agents & Apps. Steel Browser is a batteries-included browser sandbox that lets you automate the web without worrying about infrastructure."
   }
  ]
 }
