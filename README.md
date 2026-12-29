@@ -26,11 +26,11 @@ Which kinds of professional software already have an open-source version that AI
 | Data pipelines | dbt, Fivetran | [slothflowlabs/duckle](https://github.com/slothflowlabs/duckle) | 1,638 | +0 |
 | Construction estimating | Bluebeam, PlanSwift | [datadrivenconstruction/OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP) | 1,770 | +2 |
 | Circuit boards and electronics | KiCad, Altium | [aklofas/kicad-happy](https://github.com/aklofas/kicad-happy) | 2,190 | +3 |
-| Bookkeeping | QuickBooks, Xero | [TNT-Likely/BeeCount](https://github.com/TNT-Likely/BeeCount) | 3,183 | +6 |
+| Bookkeeping | QuickBooks, Xero | [TNT-Likely/BeeCount](https://github.com/TNT-Likely/BeeCount) | 3,184 | +7 |
 | Project plans and Gantt | Microsoft Project, Smartsheet | [croffasia/itsaplan](https://github.com/croffasia/itsaplan) | 3,543 | +8 |
 | Music and audio | Ableton, Logic, Audacity | [ahujasid/ableton-mcp](https://github.com/ahujasid/ableton-mcp) | 3,650 | +3 |
-| Email | Gmail, Outlook | [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) | 3,710 | +1 |
-| Genealogy | Ancestry | [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) | 3,748 | +13 |
+| Email | Gmail, Outlook | [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) | 3,711 | +2 |
+| Genealogy | Ancestry | [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) | 3,749 | +14 |
 | Forecasting | Anaplan, Prophet | [Nixtla/nixtla](https://github.com/Nixtla/nixtla) | 4,073 | +0 |
 
 ## Taken: a leader past 10,000
@@ -38,42 +38,42 @@ Which kinds of professional software already have an open-source version that AI
 | Category | People use | Leading agent-native project | Stars | 1 day |
 |---|---|---|---:|---:|
 | CRM and sales | Salesforce, HubSpot | [trycompai/crm](https://github.com/trycompai/crm) | 12,540 | +3 |
-| PDF editing and forms | Acrobat | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 16,140 | +26 |
+| PDF editing and forms | Acrobat | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 16,139 | +25 |
 | Dashboards and BI | Tableau, Power BI | [cube-js/cube](https://github.com/cube-js/cube) | 21,821 | +7 |
 | Architecture and BIM | Revit, SketchUp | [pascalorg/editor](https://github.com/pascalorg/editor) | 27,061 | +23 |
 | Office documents | Word, Excel, PowerPoint | [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 34,375 | +1 |
 | 3D modeling and CAD | Blender, SolidWorks, AutoCAD | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 42,291 | +93 |
-| Photo and image editing | Photoshop, Lightroom | [storytold/photocraft](https://github.com/storytold/photocraft) | 86,647 | +110 |
-| UI and brand design | Figma | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 113,930 | +63 |
-| Diagrams | Visio, Lucidchart | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 115,172 | +151 |
-| Video editing | Premiere, CapCut | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 115,930 | +246 |
-| Browser control | Chrome | [browser-use/browser-use](https://github.com/browser-use/browser-use) | 124,614 | +17 |
+| Photo and image editing | Photoshop, Lightroom | [storytold/photocraft](https://github.com/storytold/photocraft) | 86,649 | +112 |
+| UI and brand design | Figma | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 113,932 | +65 |
+| Diagrams | Visio, Lucidchart | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 115,176 | +155 |
+| Video editing | Premiere, CapCut | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 115,934 | +250 |
+| Browser control | Chrome | [browser-use/browser-use](https://github.com/browser-use/browser-use) | 124,613 | +16 |
 
 ## Fastest growing over 1 day
 
 | Project | Stars | Gained |
 |---|---:|---:|
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 41,513 | +297 |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 115,930 | +246 |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 115,172 | +151 |
-| [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 30,313 | +121 |
-| [storytold/photocraft](https://github.com/storytold/photocraft) | 86,647 | +110 |
-| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | 23,423 | +106 |
-| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 91,762 | +94 |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 41,516 | +300 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 115,934 | +250 |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 115,176 | +155 |
+| [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 30,315 | +123 |
+| [storytold/photocraft](https://github.com/storytold/photocraft) | 86,649 | +112 |
+| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | 23,426 | +109 |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 91,763 | +95 |
 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 42,291 | +93 |
-| [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) | 10,157 | +83 |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 84,622 | +82 |
+| [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) | 10,159 | +85 |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 84,623 | +83 |
 
 ## Every project counted
 
 <details><summary><b>3D modeling and CAD</b> (9)</summary>
 
 - [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender), 42,291 stars. Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.
-- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta), 41,513 stars. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
-- [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad), 29,525 stars. Design physical products with AI
-- [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft), 23,423 stars. SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta), 41,516 stars. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+- [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad), 29,526 stars. Design physical products with AI
+- [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft), 23,426 stars. SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.
 - [arjun988/blender-skills](https://github.com/arjun988/blender-skills), 10,181 stars. 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
-- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills), 8,094 stars. Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, expor
+- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills), 8,096 stars. Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, expor
 - [Adam-CAD/CADAM](https://github.com/Adam-CAD/CADAM), 5,562 stars. CADAM is the open source text-to-CAD web application
 - [Bndrwe/bob](https://github.com/Bndrwe/bob), 4,683 stars. A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.
 - [wzyn20051216/solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill), 3,711 stars. Reliable AI Skill + MCP toolkit for agent-driven desktop CAD automation.
@@ -84,7 +84,7 @@ Which kinds of professional software already have an open-source version that AI
 
 - [pascalorg/editor](https://github.com/pascalorg/editor), 27,061 stars. Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
 - [IPedrax/BIMCraft](https://github.com/IPedrax/BIMCraft), 1,576 stars. BIMCraft: building information modeling; an open-source, clean-room take on the Revit workflow in pure Rust, built to be driven by agents
-- [U-C4N/Autocad-MCP](https://github.com/U-C4N/Autocad-MCP), 751 stars. AutoCAD MCP server for AI agents (Claude, Cursor, any MCP client): 240+ tools to draw, edit and read DWG/DXF drawings. Live AutoCAD via COM, or headless with ez
+- [U-C4N/Autocad-MCP](https://github.com/U-C4N/Autocad-MCP), 752 stars. AutoCAD MCP server for AI agents (Claude, Cursor, any MCP client): 240+ tools to draw, edit and read DWG/DXF drawings. Live AutoCAD via COM, or headless with ez
 - [datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction](https://github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction), 520 stars. 221 AI skills for construction: BIM analysis, cost estimation, scheduling, document control, and automation with Claude Code
 - [3dneweraai/3d-new-era-ai](https://github.com/3dneweraai/3d-new-era-ai), 445 stars. Open-source home design and floor plan editor in Rust (a Sweet Home 3D alternative) with a built-in MCP server: your AI agent draws walls, furnishes rooms, chec
 - [mcp-servers-for-revit/mcp-server-for-revit-python](https://github.com/mcp-servers-for-revit/mcp-server-for-revit-python), 258 stars. 
@@ -96,7 +96,7 @@ Which kinds of professional software already have an open-source version that AI
 
 <details><summary><b>Bookkeeping</b> (5)</summary>
 
-- [TNT-Likely/BeeCount](https://github.com/TNT-Likely/BeeCount), 3,183 stars. Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP
+- [TNT-Likely/BeeCount](https://github.com/TNT-Likely/BeeCount), 3,184 stars. Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP
 - [bex-co/beancount-io](https://github.com/bex-co/beancount-io), 2,452 stars. 💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI agents. Polished iOS & Android app built with React Native + Expo.
 - [intuit/quickbooks-online-mcp-server](https://github.com/intuit/quickbooks-online-mcp-server), 484 stars. The QuickBooks MCP Server lets AI assistants access QuickBooks data via a standard interface. It uses the Model Context Protocol to expose QBO features as calla
 - [dubbl-org/dubbl](https://github.com/dubbl-org/dubbl), 78 stars. A full-featured, open-source alternative to Xero and QuickBooks. It is API-first, developer-friendly, and built for teams that want full control over their fina
@@ -106,11 +106,11 @@ Which kinds of professional software already have an open-source version that AI
 
 <details><summary><b>Browser control</b> (7)</summary>
 
-- [browser-use/browser-use](https://github.com/browser-use/browser-use), 124,614 stars. Stealth browser infrastructure for AI agents.
+- [browser-use/browser-use](https://github.com/browser-use/browser-use), 124,613 stars. Stealth browser infrastructure for AI agents.
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser), 57,013 stars. Browser automation CLI for AI agents
 - [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp), 41,634 stars. Playwright MCP server
-- [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI), 33,921 stars. Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
-- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite), 30,313 stars. The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, with
+- [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI), 33,922 stars. Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
+- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite), 30,315 stars. The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, with
 - [browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS), 14,864 stars. 🌐 The browser built for your agents!
 - [nanobrowser/nanobrowser](https://github.com/nanobrowser/nanobrowser), 14,689 stars. Open-source AI agent for web automation. Use your real, logged-in browser to automate daily tasks.
 
@@ -183,8 +183,8 @@ Which kinds of professional software already have an open-source version that AI
 
 <details><summary><b>Diagrams</b> (7)</summary>
 
-- [tt-a1i/archify](https://github.com/tt-a1i/archify), 115,172 stars. Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An A
-- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design), 84,622 stars. Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. 
+- [tt-a1i/archify](https://github.com/tt-a1i/archify), 115,176 stars. Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An A
+- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design), 84,623 stars. Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. 
 - [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer), 11,977 stars. Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps
 - [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill), 11,533 stars. Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested d
 - [markdown-viewer/skills](https://github.com/markdown-viewer/skills), 3,445 stars. Opinionated skills for AI coding agents to create stunning diagrams and visualizations directly in Markdown. These skills extend agent capabilities across diagr
@@ -195,7 +195,7 @@ Which kinds of professional software already have an open-source version that AI
 
 <details><summary><b>Email</b> (2)</summary>
 
-- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp), 3,710 stars. Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool
+- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp), 3,711 stars. Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool
 - [Wh1isper/mcp-email-server](https://github.com/Wh1isper/mcp-email-server), 468 stars. Local multi-account email MCP server (IMAP/SMTP) for Claude Desktop, Claude Code, Codex, Cursor & OpenClaw — connect Gmail, iCloud, Fastmail, Proton Mail Bridge
 
 </details>
@@ -211,7 +211,7 @@ Which kinds of professional software already have an open-source version that AI
 
 <details><summary><b>Genealogy</b> (5)</summary>
 
-- [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research), 3,748 stars. Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Rep
+- [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research), 3,749 stars. Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Rep
 - [ItIsCuthNotCup/genealogy-agent-skills](https://github.com/ItIsCuthNotCup/genealogy-agent-skills), 148 stars. Apache-2.0 AI agent skills & stdlib CLIs for deep primary-source genealogy (US 1950 Census/PHMC OCR, Southern Italian State Archives, Ulster-Scots/PRONI, surnam
 - [kravtsovd/agentic-genealogy](https://github.com/kravtsovd/agentic-genealogy), 63 stars. Find your family history with an AI agent, without fooling yourself. Method, data formats, and archive catalog for the former USSR. No family data.
 - [Kinprove/genealogy-research-recipes](https://github.com/Kinprove/genealogy-research-recipes), 56 stars. Fact-checked genealogy research recipes for AI agents: DNA evidence and record searches.
@@ -240,9 +240,9 @@ Which kinds of professional software already have an open-source version that AI
 <details><summary><b>Office documents</b> (6)</summary>
 
 - [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI), 34,375 stars. OfficeCLI is the first and best Office suite purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, singl
-- [dream-num/univer](https://github.com/dream-num/univer), 32,788 stars. Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Buil
-- [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice), 16,140 stars. Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Clau
-- [tw93/Kami](https://github.com/tw93/Kami), 12,986 stars. 👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.
+- [dream-num/univer](https://github.com/dream-num/univer), 32,789 stars. Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Buil
+- [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice), 16,139 stars. Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Clau
+- [tw93/Kami](https://github.com/tw93/Kami), 12,989 stars. 👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.
 - [ningzimu/codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill), 8,740 stars. GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents
 - [icip-cas/PPTAgent](https://github.com/icip-cas/PPTAgent), 5,351 stars. An Agentic Framework for Reflective PowerPoint Generation
 
@@ -250,7 +250,7 @@ Which kinds of professional software already have an open-source version that AI
 
 <details><summary><b>PDF editing and forms</b> (2)</summary>
 
-- [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice), 16,140 stars. Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Clau
+- [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice), 16,139 stars. Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Clau
 - [nfsarch33/pdf-mcp-server](https://github.com/nfsarch33/pdf-mcp-server), 16 stars. Local-first CLI + MCP server for everything PDF: form fill, OCR, redaction, signatures, table extraction, and LLM-backed document understanding.
 
 </details>
@@ -265,7 +265,7 @@ Which kinds of professional software already have an open-source version that AI
 
 <details><summary><b>Photo and image editing</b> (7)</summary>
 
-- [storytold/photocraft](https://github.com/storytold/photocraft), 86,647 stars. PhotoCraft: An open-source photo editor written from scratch in pure Rust
+- [storytold/photocraft](https://github.com/storytold/photocraft), 86,649 stars. PhotoCraft: An open-source photo editor written from scratch in pure Rust
 - [alisaitteke/photoshop-mcp](https://github.com/alisaitteke/photoshop-mcp), 1,265 stars. MCP for Adobe Photoshop. 118 tools. Control from Cursor, Claude or custom LLMs.
 - [loonghao/photoshop-python-api-mcp-server](https://github.com/loonghao/photoshop-python-api-mcp-server), 369 stars. A Model Context Protocol (MCP) server that interfaces with Adobe Photoshop's Python API. Enables LLMs to execute image editing operations, automate workflows, a
 - [zachshallbetter/adobe-mcp](https://github.com/zachshallbetter/adobe-mcp), 72 stars. Local MCP servers for Adobe InDesign, Illustrator, Photoshop, After Effects and Premiere Pro: 1,198 tools for AI assistants. Part of Creative MCP.
@@ -332,25 +332,25 @@ Which kinds of professional software already have an open-source version that AI
 
 <details><summary><b>UI and brand design</b> (7)</summary>
 
-- [nexu-io/open-design](https://github.com/nexu-io/open-design), 113,930 stars. The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and 
-- [Nutlope/hallmark](https://github.com/Nutlope/hallmark), 73,514 stars. Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
+- [nexu-io/open-design](https://github.com/nexu-io/open-design), 113,932 stars. The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and 
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark), 73,515 stars. Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 - [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design), 33,001 stars. Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design 
 - [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP), 16,511 stars. MCP server to provide Figma layout information to AI coding agents like Cursor
 - [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill), 10,251 stars. A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference l
-- [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill), 10,157 stars. Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.
+- [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill), 10,159 stars. Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.
 - [southleft/figma-console-mcp](https://github.com/southleft/figma-console-mcp), 3,742 stars. Your design system as an API. Connect AI to Figma for extraction, creation, and debugging.
 
 </details>
 
 <details><summary><b>Video editing</b> (7)</summary>
 
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes), 115,930 stars. Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen
-- [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage), 91,762 stars. Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from script
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes), 115,934 stars. Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen
+- [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage), 91,763 stars. Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from script
 - [browser-use/video-use](https://github.com/browser-use/video-use), 32,862 stars. Edit videos with coding agents
-- [nexu-io/openmotion](https://github.com/nexu-io/openmotion), 21,330 stars. The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube S
-- [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill), 19,063 stars. Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness
-- [palmier-io/palmier-pro](https://github.com/palmier-io/palmier-pro), 14,941 stars. macOS video editor built for AI
-- [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut), 3,878 stars. Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.
+- [nexu-io/openmotion](https://github.com/nexu-io/openmotion), 21,333 stars. The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube S
+- [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill), 19,064 stars. Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness
+- [palmier-io/palmier-pro](https://github.com/palmier-io/palmier-pro), 14,943 stars. macOS video editor built for AI
+- [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut), 3,879 stars. Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.
 
 </details>
 

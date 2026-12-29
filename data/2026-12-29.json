@@ -17,7 +17,7 @@
     },
     {
      "repo": "wrong-nebula/sculta",
-     "stars": 41513,
+     "stars": 41516,
      "forks": 3174,
      "created": "2026-12-02",
      "pushed": "2026-12-29",
@@ -26,7 +26,7 @@
     },
     {
      "repo": "earthtojake/text-to-cad",
-     "stars": 29525,
+     "stars": 29526,
      "forks": 2830,
      "created": "2026-04-22",
      "pushed": "2026-12-29",
@@ -35,7 +35,7 @@
     },
     {
      "repo": "tangency-labs/solidcraft",
-     "stars": 23423,
+     "stars": 23426,
      "forks": 3465,
      "created": "2026-10-07",
      "pushed": "2026-12-29",
@@ -53,7 +53,7 @@
     },
     {
      "repo": "EL4CTEO/blender-skills",
-     "stars": 8094,
+     "stars": 8096,
      "forks": 691,
      "created": "2026-10-14",
      "pushed": "2026-12-26",
@@ -113,7 +113,7 @@
     },
     {
      "repo": "U-C4N/Autocad-MCP",
-     "stars": 751,
+     "stars": 752,
      "forks": 147,
      "created": "2026-04-27",
      "pushed": "2026-12-22",
@@ -182,8 +182,8 @@
    "projects": [
     {
      "repo": "heygen-com/hyperframes",
-     "stars": 115930,
-     "forks": 11190,
+     "stars": 115934,
+     "forks": 11191,
      "created": "2026-03-10",
      "pushed": "2026-12-29",
      "license": "Apache-2.0",
@@ -191,7 +191,7 @@
     },
     {
      "repo": "OpenMontageInc/OpenMontage",
-     "stars": 91762,
+     "stars": 91763,
      "forks": 12571,
      "created": "2026-03-29",
      "pushed": "2026-12-28",
@@ -209,7 +209,7 @@
     },
     {
      "repo": "nexu-io/openmotion",
-     "stars": 21330,
+     "stars": 21333,
      "forks": 2157,
      "created": "2026-05-11",
      "pushed": "2026-12-29",
@@ -218,7 +218,7 @@
     },
     {
      "repo": "kajisho5/ffmpeg-skill",
-     "stars": 19063,
+     "stars": 19064,
      "forks": 1483,
      "created": "2026-09-03",
      "pushed": "2026-12-29",
@@ -227,7 +227,7 @@
     },
     {
      "repo": "palmier-io/palmier-pro",
-     "stars": 14941,
+     "stars": 14943,
      "forks": 1174,
      "created": "2026-04-07",
      "pushed": "2026-12-22",
@@ -236,7 +236,7 @@
     },
     {
      "repo": "0xsline/OpenChatCut",
-     "stars": 3878,
+     "stars": 3879,
      "forks": 606,
      "created": "2026-07-15",
      "pushed": "2026-12-25",
@@ -251,7 +251,7 @@
    "projects": [
     {
      "repo": "storytold/photocraft",
-     "stars": 86647,
+     "stars": 86649,
      "forks": 14896,
      "created": "2026-09-30",
      "pushed": "2026-12-29",
@@ -389,7 +389,7 @@
     },
     {
      "repo": "dream-num/univer",
-     "stars": 32788,
+     "stars": 32789,
      "forks": 2843,
      "created": "2022-09-29",
      "pushed": "2026-12-29",
@@ -398,7 +398,7 @@
     },
     {
      "repo": "genspark-ai/genoffice",
-     "stars": 16140,
+     "stars": 16139,
      "forks": 2141,
      "created": "2026-07-31",
      "pushed": "2026-12-29",
@@ -407,7 +407,7 @@
     },
     {
      "repo": "tw93/Kami",
-     "stars": 12986,
+     "stars": 12989,
      "forks": 601,
      "created": "2026-04-20",
      "pushed": "2026-12-26",
@@ -440,7 +440,7 @@
    "projects": [
     {
      "repo": "genspark-ai/genoffice",
-     "stars": 16140,
+     "stars": 16139,
      "forks": 2141,
      "created": "2026-07-31",
      "pushed": "2026-12-29",
@@ -464,7 +464,7 @@
    "projects": [
     {
      "repo": "tt-a1i/archify",
-     "stars": 115172,
+     "stars": 115176,
      "forks": 7925,
      "created": "2026-04-15",
      "pushed": "2026-12-29",
@@ -473,7 +473,7 @@
     },
     {
      "repo": "cathrynlavery/diagram-design",
-     "stars": 84622,
+     "stars": 84623,
      "forks": 5722,
      "created": "2026-04-16",
      "pushed": "2026-12-28",
@@ -533,7 +533,7 @@
    "projects": [
     {
      "repo": "nexu-io/open-design",
-     "stars": 113930,
+     "stars": 113932,
      "forks": 12724,
      "created": "2026-04-28",
      "pushed": "2026-12-29",
@@ -542,7 +542,7 @@
     },
     {
      "repo": "Nutlope/hallmark",
-     "stars": 73514,
+     "stars": 73515,
      "forks": 4317,
      "created": "2026-04-27",
      "pushed": "2026-11-11",
@@ -578,7 +578,7 @@
     },
     {
      "repo": "dickwu/apple-design-skill",
-     "stars": 10157,
+     "stars": 10159,
      "forks": 745,
      "created": "2026-02-27",
      "pushed": "2026-12-23",
@@ -897,7 +897,7 @@
     {
      "repo": "sherwinvishesh/clara",
      "stars": 1562,
-     "forks": 198,
+     "forks": 208,
      "created": "2026-11-26",
      "pushed": "2026-12-25",
      "license": "Apache-2.0",
@@ -929,7 +929,7 @@
    "projects": [
     {
      "repo": "TNT-Likely/BeeCount",
-     "stars": 3183,
+     "stars": 3184,
      "forks": 449,
      "created": "2025-09-06",
      "pushed": "2026-12-28",
@@ -1112,7 +1112,7 @@
    "projects": [
     {
      "repo": "taylorwilsdon/google_workspace_mcp",
-     "stars": 3710,
+     "stars": 3711,
      "forks": 1189,
      "created": "2025-04-27",
      "pushed": "2026-12-27",
@@ -1310,7 +1310,7 @@
    "projects": [
     {
      "repo": "DenisSergeevitch/ex-ussr-kinship-research",
-     "stars": 3748,
+     "stars": 3749,
      "forks": 394,
      "created": "2026-10-25",
      "pushed": "2026-12-28",
@@ -1361,7 +1361,7 @@
    "projects": [
     {
      "repo": "browser-use/browser-use",
-     "stars": 124614,
+     "stars": 124613,
      "forks": 14019,
      "created": "2024-10-31",
      "pushed": "2026-12-28",
@@ -1388,8 +1388,8 @@
     },
     {
      "repo": "jackwener/OpenCLI",
-     "stars": 33921,
-     "forks": 3313,
+     "stars": 33922,
+     "forks": 3314,
      "created": "2026-03-14",
      "pushed": "2026-12-23",
      "license": "Apache-2.0",
@@ -1397,7 +1397,7 @@
     },
     {
      "repo": "citrolabs/ego-lite",
-     "stars": 30313,
+     "stars": 30315,
      "forks": 1714,
      "created": "2026-04-16",
      "pushed": "2026-12-29",
