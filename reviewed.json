@@ -1,0 +1,233 @@
+{
+ "note": "Reviewed from public descriptions, not hands-on tests. `no` means it does not belong in this index, not that it is bad.",
+ "yes": {
+  "3D modeling and CAD": [
+   "ahujasid/mcp-for-blender",
+   "wrong-nebula/sculta",
+   "earthtojake/text-to-cad",
+   "tangency-labs/solidcraft",
+   "arjun988/blender-skills",
+   "EL4CTEO/blender-skills",
+   "Adam-CAD/CADAM",
+   "Bndrwe/bob",
+   "wzyn20051216/solidworks-automation-skill"
+  ],
+  "Architecture and BIM": [
+   "pascalorg/editor",
+   "IPedrax/BIMCraft",
+   "U-C4N/Autocad-MCP",
+   "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+   "3dneweraai/3d-new-era-ai",
+   "mcp-servers-for-revit/mcp-server-for-revit-python",
+   "bimwright/rvt-mcp",
+   "Sam-AEC/aec-model-bridge",
+   "HorizunGroup/horizun-revit-mcp"
+  ],
+  "Video editing": [
+   "heygen-com/hyperframes",
+   "OpenMontageInc/OpenMontage",
+   "browser-use/video-use",
+   "nexu-io/openmotion",
+   "kajisho5/ffmpeg-skill",
+   "palmier-io/palmier-pro",
+   "0xsline/OpenChatCut"
+  ],
+  "Photo and image editing": [
+   "storytold/photocraft",
+   "alisaitteke/photoshop-mcp",
+   "loonghao/photoshop-python-api-mcp-server",
+   "Tanvir-Chowdhury/LucentEdit",
+   "enhengX/krita-relay",
+   "imgly/codesign",
+   "zachshallbetter/adobe-mcp"
+  ],
+  "Music and audio": [
+   "ahujasid/ableton-mcp",
+   "owoevan-dev/music-skill",
+   "miskibin/synkopa",
+   "bmz404/ReelCue",
+   "bschoepke/ableton-live-mcp",
+   "8cheh/dsh-medit"
+  ],
+  "Office documents": [
+   "iOfficeAI/OfficeCLI",
+   "genspark-ai/genoffice",
+   "dream-num/univer",
+   "icip-cas/PPTAgent",
+   "ningzimu/codex-ppt-skill",
+   "tw93/Kami"
+  ],
+  "PDF editing and forms": [
+   "genspark-ai/genoffice",
+   "nfsarch33/pdf-mcp-server"
+  ],
+  "Diagrams": [
+   "tt-a1i/archify",
+   "cathrynlavery/diagram-design",
+   "nicobailon/visual-explainer",
+   "Agents365-ai/drawio-skill",
+   "markdown-viewer/skills",
+   "caru-ini/stack-diagram",
+   "yctimlin/mcp_excalidraw"
+  ],
+  "UI and brand design": [
+   "nexu-io/open-design",
+   "Nutlope/hallmark",
+   "alchaincyf/huashu-design",
+   "GLips/Figma-Context-MCP",
+   "kaankiziltug/logo-design-skill",
+   "dickwu/apple-design-skill",
+   "southleft/figma-console-mcp"
+  ],
+  "Circuit boards and electronics": [
+   "aklofas/kicad-happy",
+   "BackplaneWorks/Backplane",
+   "zhoushoujianwork/easyeda-agent",
+   "tangency-labs/pcbcraft",
+   "oaslananka/kicad-mcp-pro",
+   "daishuge/pcb-skill"
+  ],
+  "Maps and GIS": [
+   "dekart-xyz/geosql",
+   "nkarasiak/qgis-mcp"
+  ],
+  "Statistics and experiments": [
+   "brycewang-stanford/StatsPAI",
+   "JiamWei624/CausalOps"
+  ],
+  "Forecasting": [
+   "TimeCopilot/timecopilot",
+   "D2I-Group/TSFLab",
+   "skforecast/skforecast-ai",
+   "Nixtla/nixtla"
+  ],
+  "Dashboards and BI": [
+   "cube-js/cube",
+   "Canner/WrenAI",
+   "getnao/nao",
+   "microsoft/powerbi-modeling-mcp",
+   "data-goblin/power-bi-agentic-development",
+   "tableau/tableau-mcp",
+   "mprove-io/mprove"
+  ],
+  "Data pipelines": [
+   "AltimateAI/altimate-code",
+   "dbt-labs/dbt-agent-skills",
+   "astronomer/agents",
+   "slothflowlabs/duckle"
+  ],
+  "Shift rosters and routes": [
+   "szeider/mcp-solver",
+   "Jacck/mcp-ortools"
+  ],
+  "Project plans and Gantt": [
+   "croffasia/itsaplan",
+   "sherwinvishesh/clara",
+   "dotpm/obsidian-pm",
+   "taskade/mcp"
+  ],
+  "Bookkeeping": [
+   "bex-co/beancount-io",
+   "intuit/quickbooks-online-mcp-server",
+   "dubbl-org/dubbl",
+   "giltotherescue/slashbooks",
+   "TNT-Likely/BeeCount"
+  ],
+  "Taxes": [
+   "karanb192/itr-wala",
+   "openaccountants/openaccountants",
+   "UpstageAI/korean-tax-calc-mcp",
+   "kentaroajisaka/tax-law-mcp"
+  ],
+  "Contracts and legal review": [
+   "Open-Source-Legal/OpenContracts",
+   "evolsb/claude-legal-skill",
+   "JSv4/Docxodus"
+  ],
+  "RFPs and proposals": [
+   "AnshMNSoni/B2B-RFP-Agent"
+  ],
+  "CRM and sales": [
+   "trycompai/crm",
+   "macro-inc/macro",
+   "relaticle/relaticle",
+   "pdovhomilja/nextcrm-app"
+  ],
+  "Email": [
+   "taylorwilsdon/google_workspace_mcp",
+   "Wh1isper/mcp-email-server"
+  ],
+  "Phone and voice agent testing": [
+   "attenlabs/hotato",
+   "egma-ai/egma",
+   "EfficientAI-tech/efficientAI"
+  ],
+  "Compliance evidence": [
+   "better-isms/grcskills",
+   "kriss-b/llm-iso27001"
+  ],
+  "Construction estimating": [
+   "datadrivenconstruction/OpenConstructionERP",
+   "Kentucky-ai/opentakeoff",
+   "braedonsaunders/bidwright",
+   "constructelligence-lab/construction-agent-skills"
+  ],
+  "Simulation": [
+   "AirsupHQ/factory-skill",
+   "yusong652/itasca-mcp",
+   "omnilink-tech/omnisim"
+  ],
+  "Print and packaging": [
+   "Chenruishuo/posterly",
+   "OpenRaiser/PaperFit",
+   "lucdesign/indesign-mcp-server",
+   "nutriandrea/adobe-indesign-mcp"
+  ],
+  "Genealogy": [
+   "DenisSergeevitch/ex-ussr-kinship-research",
+   "ItIsCuthNotCup/genealogy-agent-skills",
+   "kravtsovd/agentic-genealogy",
+   "Kinprove/genealogy-research-recipes",
+   "Scormave/gramps-web-mcp"
+  ],
+  "Browser control": [
+   "browser-use/browser-use",
+   "vercel-labs/agent-browser",
+   "microsoft/playwright-mcp",
+   "jackwener/OpenCLI",
+   "citrolabs/ego-lite",
+   "browseros-ai/BrowserOS",
+   "nanobrowser/nanobrowser"
+  ]
+ },
+ "no": [
+  "Datalogic5/anylogic",
+  "Giskard-AI/giskard-oss",
+  "Jaimin4518/OnScreen-Liftoff-Protocol",
+  "Nexting-ai/nexting",
+  "agentes-chat/agentes-chat",
+  "aka-erfan/CostX-BIM-Estimating-Setup-Guide",
+  "alpkeskin/mosint",
+  "aoci-spec/aoci-code",
+  "apify/apify-mcp-server",
+  "career-ops-hq/career-ops",
+  "cloveric/tarobird",
+  "droidrun/mobilerun",
+  "eracle/OpenOutreach",
+  "firecrawl/cli",
+  "firecrawl/firecrawl-mcp-server",
+  "gnekt/My-Brain-Is-Full-Crew",
+  "gosom/google-maps-scraper",
+  "greenfield-inc/Pane",
+  "maxrave-dev/kotlin-footguns",
+  "nano-muse/nanoMuse",
+  "opendatalab/MinerU",
+  "pibotspace/PiBot",
+  "redhat-et/ripwire",
+  "retentioneering/retentioneering-tools",
+  "samugit83/redamon",
+  "strukto-ai/mirage",
+  "trailhq/Trail-Code",
+  "xerj-org/xerj"
+ ]
+}
